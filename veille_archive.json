@@ -1,8 +1,216 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-11-30",
- "total_articles": 338,
+ "last_updated": "2026-12-01",
+ "total_articles": 354,
  "articles": [
+  {
+   "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+   "date": "2026-12-01",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+   "date": "2026-12-01",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+   "date": "2026-12-01",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+   "date": "2026-12-01",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+   "date": "2026-12-01",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+   "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+   "date": "2026-12-01",
+   "source": "it-connect.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027 a été publié sur IT-Connect.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+   "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+   "date": "2026-12-01",
+   "source": "it-connect.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows a été publié sur ...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+   "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+   "date": "2026-12-01",
+   "source": "it-connect.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur...",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+   "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+   "date": "2026-12-01",
+   "source": "bleepingcomputer.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Canada says AI-driven attack breached its export permit system",
+   "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+   "date": "2026-12-01",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+   "date": "2026-12-01",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+   "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+   "date": "2026-12-01",
+   "source": "bleepingcomputer.com",
+   "category": "Souveraineté & RGPD",
+   "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+   "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+   "date": "2026-12-01",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631, allows an attacker wh...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+   "date": "2026-12-01",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools. Global Affairs Canada, the country's foreign ministry, t...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+   "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+   "date": "2026-12-01",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled. \"With this update, you can keep...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
+  {
+   "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+   "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+   "date": "2026-12-01",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday. The two schemes are the standards meant to keep dat...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-01"
+  },
   {
    "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",

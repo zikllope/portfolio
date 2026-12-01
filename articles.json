@@ -1,163 +1,163 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "total_articles": 12,
   "articles": [
     {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-050 (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-050/",
-      "date": "2026-11-30",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une analyse de risques pour prioriser l'...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-11-30"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Apache Struts (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1645/",
-      "date": "2026-11-30",
+      "title": "Multiples vulnérabilités dans OpenOffice (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1649/",
+      "date": "2026-12-01",
       "source": "cert.ssi.gouv.fr",
       "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Apache Struts. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+      "summary": "De multiples vulnérabilités ont été découvertes dans OpenOffice. Elles permettent à un attaquant de provoquer un déni de service à distance et une atteinte à l'intégrité des données.",
       "tags": [
         "Veille RSS",
         "Souveraineté & RGPD"
       ],
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
-      "title": "Vulnérabilité dans les produits HPE Aruba Networking (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1643/",
-      "date": "2026-11-30",
+      "title": "Vulnérabilité dans Samba (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1650/",
+      "date": "2026-12-01",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Souveraineté & RGPD",
+      "summary": "Une vulnérabilité a été découverte dans Samba. Elle permet à un attaquant de provoquer une atteinte à l'intégrité des données.",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Shibboleth Service Provider (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1648/",
+      "date": "2026-12-01",
       "source": "cert.ssi.gouv.fr",
       "category": "Sécurité & Infrastructure",
-      "summary": "Une vulnérabilité a été découverte dans les produits HPE Aruba Networking. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Shibboleth Service Provider. Elles permettent à un attaquant de provoquer une injection SQL (SQLi) et un contournement de la politique de sécurité.",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
-      "title": "Multiples vulnérabilités dans GLPI (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1646/",
-      "date": "2026-11-30",
+      "title": "Multiples vulnérabilités dans les produits Foxit (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1647/",
+      "date": "2026-12-01",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Souveraineté & RGPD",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Foxit. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "title": "Multiples vulnérabilités dans Citrix XenServer (01 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1651/",
+      "date": "2026-12-01",
       "source": "cert.ssi.gouv.fr",
       "category": "Sécurité & Infrastructure",
-      "summary": "De multiples vulnérabilités ont été découvertes dans GLPI. Elles permettent à un attaquant de provoquer une élévation de privilèges et une injection de code indirecte à distance (XSS).",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Citrix XenServer. Elles permettent à un attaquant de provoquer une élévation de privilèges et un contournement de la politique de sécurité.",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
-      "title": "Vulnérabilité dans VMware Tanzu RabbitMQ (30 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1641/",
-      "date": "2026-11-30",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Une vulnérabilité a été découverte dans VMware Tanzu RabbitMQ. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-11-30"
-    },
-    {
-      "title": "Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement",
-      "link": "https://www.it-connect.fr/rsa-casse-ia-rumeurs-cirg-cryptographie/",
-      "date": "2026-11-30",
+      "title": "Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027",
+      "link": "https://www.it-connect.fr/kyber-galaxy-nvidia-spacex-data-center-orbite/",
+      "date": "2026-12-01",
       "source": "it-connect.fr",
       "category": "Sécurité & Infrastructure",
-      "summary": "RSA cassé par l'IA ? 21 cryptographes lancent un groupe chargé de conseiller sur la divulgation d'informations en cas de cassage d'un algorithme de chiffrement. Le post Cryptographie vs IA : 21 experts s’organisent face à d’éventuelles attaques contre le chiffrement a été publ...",
+      "summary": "Nvidia a dévoilé Kyber Galaxy, un rack Vera Rubin NVL72 conçu avec SpaceX pour des data centers en orbite alimentés au solaire. Un projet fou. Le post Kyber Galaxy : Nvidia et SpaceX veulent mettre un système IA de 72 GPU en orbite en 2027 a été publié sur IT-Connect.",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
-      "title": "Des labos d’IA assis sur une « bombe » cryptographique prête à exploser ? 21 cryptographes créent un collectif pour gérer la crise si elle arrive",
-      "link": "https://www.numerama.com/tech/2387585-des-labos-dia-assis-sur-une-bombe-cryptographique-prete-a-exploser-21-cryptographes-creent-un-collectif-pour-gerer-la-crise-si-elle-arrive.html",
-      "date": "2026-11-30",
-      "source": "numerama.com",
+      "title": "AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows",
+      "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
+      "date": "2026-12-01",
+      "source": "it-connect.fr",
       "category": "Sécurité & Infrastructure",
-      "summary": "Vingt et un cryptographes, dont Dan Boneh (Stanford) et Matthew Green (Johns Hopkins), ont fondé le Cryptography Incident Review Group, un collectif chargé d'évaluer les percées dans le cassage du chiffrement, dévoilé le 29 novembre. Il apparaît quatre jours après qu'un inform...",
+      "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows a été publié sur ...",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-11-30"
+      "added": "2026-12-01"
     },
     {
-      "title": "Multiples vulnérabilités dans Xen (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1631/",
-      "date": "2026-11-27",
-      "source": "cert.ssi.gouv.fr",
+      "title": "React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets",
+      "link": "https://www.it-connect.fr/react2keys-react2shell-vol-secrets/",
+      "date": "2026-12-01",
+      "source": "it-connect.fr",
       "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "summary": "La campagne React2Keys exploite la faille React2Shell dans Next.js : plus de 50 000 clés cloud, d'IA et de bases de données volées. Voici l'essentiel à savoir. Le post React2Keys : une campagne automatisée exploite React2Shell pour voler plus de 50 000 secrets a été publié sur...",
       "tags": [
         "Veille RSS",
         "Souveraineté & RGPD"
       ],
-      "added": "2026-11-28"
+      "added": "2026-12-01"
     },
     {
-      "title": "Multiples vulnérabilités dans les produits IBM (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1640/",
-      "date": "2026-11-27",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+      "date": "2026-12-01",
+      "source": "bleepingcomputer.com",
+      "category": "IA locale & Self-hosting",
+      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
       "tags": [
         "Veille RSS",
-        "Souveraineté & RGPD"
+        "IA locale & Self-hosting"
       ],
-      "added": "2026-11-28"
+      "added": "2026-12-01"
     },
     {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1638/",
-      "date": "2026-11-27",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, un déni de service à distance et une atteinte à l'intégrité des données.",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-11-28"
-    },
-    {
-      "title": "Multiples vulnérabilités dans FreeRADIUS (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1632/",
-      "date": "2026-11-27",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans FreeRADIUS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-11-28"
-    },
-    {
-      "title": "Multiples vulnérabilités dans le noyau Linux de Debian LTS (27 novembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1639/",
-      "date": "2026-11-27",
-      "source": "cert.ssi.gouv.fr",
+      "title": "Canada says AI-driven attack breached its export permit system",
+      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
+      "date": "2026-12-01",
+      "source": "bleepingcomputer.com",
       "category": "Sécurité & Infrastructure",
-      "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Debian LTS. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-11-28"
+      "added": "2026-12-01"
+    },
+    {
+      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "date": "2026-12-01",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-01"
+    },
+    {
+      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
+      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
+      "date": "2026-12-01",
+      "source": "bleepingcomputer.com",
+      "category": "Souveraineté & RGPD",
+      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2026-12-01"
     }
   ]
 }

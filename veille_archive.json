@@ -1,8 +1,255 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-12-03",
- "total_articles": 370,
+ "last_updated": "2026-12-04",
+ "total_articles": 389,
  "articles": [
+  {
+   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "date": "2026-12-04",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+   "date": "2026-12-04",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Vulnérabilité dans FreeBSD (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1665/",
+   "date": "2026-12-03",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Une vulnérabilité a été découverte dans FreeBSD. Elle permet à un attaquant de provoquer une élévation de privilèges.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Shibboleth (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1664/",
+   "date": "2026-12-03",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Shibboleth. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire, une atteinte à la confidentialité des données et un contournement de la politique de sécurité.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Redmine (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1667/",
+   "date": "2026-12-03",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Redmine. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une injection de code indirecte à distance (XSS).",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
+   "date": "2026-12-03",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Mitel (03 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1668/",
+   "date": "2026-12-03",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Mitel. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur. Mitel indique que des vulnérabilités, sans identifiants CVE, sont activement exploitées.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes",
+   "link": "https://www.cnil.fr/fr/air2026",
+   "date": "2026-12-03",
+   "source": "cnil.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "Protection des droits des électeurs, ingérences étrangères… Le lundi 16 novembre 2026, la CNIL a organisé un événement dédié aux enjeux éthiques associés aux communications politiques et aux ingérences.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique",
+   "link": "https://www.it-connect.fr/nsa-post-quantique-ia-decouvertes-chiffrement/",
+   "date": "2026-12-03",
+   "source": "it-connect.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Alertée par des découvertes de labos d'IA sur le chiffrement actuel, la NSA demande d'accélérer le passage au post-quantique. Voici ce qu'il faut savoir. Le post Chiffrement : alertée par des labos d’IA, la NSA demande d’accélérer le passage au post-quantique a été publié sur ...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+   "date": "2026-12-03",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+   "link": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+   "date": "2026-12-03",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+   "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+   "date": "2026-12-03",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires ...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+   "date": "2026-12-03",
+   "source": "feeds.feedburner.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, an...",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+   "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+   "date": "2026-12-03",
+   "source": "feeds.feedburner.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service...",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+   "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+   "date": "2026-12-03",
+   "source": "feeds.feedburner.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maxi...",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+   "date": "2026-12-03",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "No organization can live like this, making AI regulation imperative",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "CPU collab releases sovereign server for European AI",
+   "link": "https://www.theregister.com/systems/2026/12/03/cpu-collab-releases-sovereign-server-for-european-ai/5314408",
+   "date": "2026-12-03",
+   "source": "theregister.com",
+   "category": "Souveraineté & RGPD",
+   "summary": "Systems powered by French CPUs and Dutch AI accelerators",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "New Survey Data Confirms It: VMs Are More Essential Than Ever in the Age of Agentic AI",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/03/partner-content-new-survey-data-confirms-it-vms-are-more-essential-than-ever-in-the-age-of-agentic-ai/5312528",
+   "date": "2026-12-03",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "PARTNER CONTENT: It turns out boundaries still matter",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
+  {
+   "title": "UK social security system restores Universal Credit, but cyberattack recovery drags on",
+   "link": "https://www.theregister.com/public-sector/2026/12/03/uk-social-security-system-restores-universal-credit-but-cyberattack-recovery-drags-on/5314203",
+   "date": "2026-12-03",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Brits regain access to online accounts as Whitehall probes suspected AI-assisted attack",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-04"
+  },
   {
    "title": "Vulnérabilité dans les produits Atlassian (02 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1652/",

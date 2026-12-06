@@ -1,8 +1,34 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-12-05",
- "total_articles": 403,
+ "last_updated": "2026-12-06",
+ "total_articles": 405,
  "articles": [
+  {
+   "title": "Rétrospectives de l’année, migration Revolut et cryptographie post-quantique – le récap tech de la semaine",
+   "link": "https://www.numerama.com/tech/2392479-retrospectives-de-lannee-migration-revolut-et-cryptographie-post-quantique-le-recap-tech-de-la-semaine.html",
+   "date": "2026-12-05",
+   "source": "numerama.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Cette semaine, Spotify, Deezer, Apple Music, YouTube, Strava et la SNCF ont lancé leurs rétrospectives annuelles. Revolut, de son côté, est devenue une vraie banque en migrant ses 9 millions de clients français sur sa nouvelle entité bancaire. Enfin, sur un note plus négative,...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-06"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "date": "2026-12-05",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least O...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-06"
+  },
   {
    "title": "The State of Cybersecurity in the Age of AI",
    "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",

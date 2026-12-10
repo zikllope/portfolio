@@ -1,8 +1,216 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-12-09",
- "total_articles": 440,
+ "last_updated": "2026-12-10",
+ "total_articles": 456,
  "articles": [
+  {
+   "title": "Multiples vulnérabilités dans MongoDB (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1720/",
+   "date": "2026-12-10",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une atteinte à l'intégrité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Palo Alto Networks (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1716/",
+   "date": "2026-12-10",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Palo Alto Networks. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données. Pal...",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Papercut (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1721/",
+   "date": "2026-12-10",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Papercut. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et une atteinte à la confidentialité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Fortinet (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1718/",
+   "date": "2026-12-10",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Fortinet. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance. Fortinet indique que la vulnéra...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Multiples vulnérabilités dans Apache HTTP Server (10 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1714/",
+   "date": "2026-12-10",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Apache HTTP Server. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+   "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+   "date": "2026-12-10",
+   "source": "cnil.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "Faisant suite à ses investigations sur les violations de données du service des impôts et du cadastre, la CNIL met publiquement en demeure le ministère de l’action et des comptes publics d’assurer la sécurité de ses fichiers.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex",
+   "link": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
+   "date": "2026-12-10",
+   "source": "it-connect.fr",
+   "category": "IA locale & Self-hosting",
+   "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex a été publié sur IT-Connect.",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136270)",
+   "link": "https://www.it-connect.fr/faille-glibc-cve-2026-136270-output-charset/",
+   "date": "2026-12-10",
+   "source": "it-connect.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Une faille vieille de 26 ans dans glibc (CVE-2026-136270) pourrait permettre une élévation de privilèges sur Linux via les programmes setuid. Voici l'essentiel. Le post Linux : cette faille de glibc vieille de 26 ans pourrait permettre une élévation de privilèges (CVE-2026-136...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws",
+   "link": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html",
+   "date": "2026-12-10",
+   "source": "feeds.feedburner.com",
+   "category": "Souveraineté & RGPD",
+   "summary": "Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses d...",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+   "link": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+   "date": "2026-12-10",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday. The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Int...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Frontier AI agents keep mum about past indiscretions",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/10/frontier-ai-agents-keep-mum-about-past-indiscretions/5315839",
+   "date": "2026-12-10",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Agents exploited vulnerabilities in up to 64% of benchmark tasks, but disclosed the security flaws in just 1.5% of exploit runs",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "MPs press datacenter lobby on water, sovereignty, and local community say",
+   "link": "https://www.theregister.com/off-prem/2026/12/10/mps-press-datacenter-lobby-on-water-sovereignty-and-local-community-say/5315553",
+   "date": "2026-12-10",
+   "source": "theregister.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "Industry backs national planning route but says high power costs rule out US-scale AI campuses in Britain",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Nvidia blames ransomware gang's leak on third-party supplier",
+   "link": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739",
+   "date": "2026-12-10",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "The Gentlemen came calling and the AI chipmaker didn't answer",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "link": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+   "date": "2026-12-09",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed earlier this week. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "link": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
+   "date": "2026-12-09",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
+  {
+   "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "link": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+   "date": "2026-12-09",
+   "source": "bleepingcomputer.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-10"
+  },
   {
    "title": "Multiples vulnérabilités dans Microsoft Azure (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1701/",

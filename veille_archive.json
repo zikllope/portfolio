@@ -1,8 +1,34 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
  "last_updated": "2026-12-16",
- "total_articles": 474,
+ "total_articles": 478,
  "articles": [
+  {
+   "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
+   "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
+   "date": "2026-12-16",
+   "source": "cnil.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "Lancée par la CNIL il y a un an, l’application FantomApp s’impose comme un outil pédagogique innovant pour sensibiliser les jeunes aux enjeux de la protection des données sur les réseaux sociaux. Avec 81 000 téléchargements et un déploiement qui se poursuit en Europe, le premi...",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "title": "ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux",
+   "link": "https://www.it-connect.fr/cve-2026-142119-onlyoffice-workspace-faille-exploitee/",
+   "date": "2026-12-16",
+   "source": "it-connect.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "La faille CVE-2026-142119 d'ONLYOFFICE Workspace permet d'exécuter des commandes sans authentification sous Linux. Elle est exploitée : voici comment réagir. Le post ONLYOFFICE Workspace : la faille CVE-2026-142119 est exploitée pour pirater les serveurs Linux a été publié sur...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-16"
+  },
   {
    "title": "Rapport social unique",
    "link": "https://www.cnil.fr/fr/rapport-social-unique",
@@ -65,6 +91,32 @@
    "tags": [
     "Veille RSS",
     "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   "date": "2026-12-15",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-16"
+  },
+  {
+   "title": "Satellite sovereignty gains ground as European buyers weigh local control",
+   "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
+   "date": "2026-12-15",
+   "source": "theregister.com",
+   "category": "IA locale & Self-hosting",
+   "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
    ],
    "added": "2026-12-16"
   },

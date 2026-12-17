@@ -1,8 +1,60 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "total_articles": 12,
   "articles": [
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "date": "2026-12-17",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
+      "date": "2026-12-17",
+      "source": "feeds.feedburner.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases are believed to include employees' phone numbers and text c...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+      "date": "2026-12-16",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-17"
+    },
+    {
+      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+      "date": "2026-12-16",
+      "source": "feeds.feedburner.com",
+      "category": "IA locale & Self-hosting",
+      "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145...",
+      "tags": [
+        "Veille RSS",
+        "IA locale & Self-hosting"
+      ],
+      "added": "2026-12-17"
+    },
     {
       "title": "FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux",
       "link": "https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes",
@@ -106,58 +158,6 @@
         "Sécurité & Infrastructure"
       ],
       "added": "2026-12-16"
-    },
-    {
-      "title": "Satellite sovereignty gains ground as European buyers weigh local control",
-      "link": "https://www.theregister.com/networks/2026/12/15/satellite-sovereignty-gains-ground-as-european-buyers-weigh-local-control/5316375",
-      "date": "2026-12-15",
-      "source": "theregister.com",
-      "category": "IA locale & Self-hosting",
-      "summary": "Survey puts supplier ownership and location narrowly ahead of reliability in critical comms procurement",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-16"
-    },
-    {
-      "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-      "date": "2026-12-14",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploitée d'une analyse de risques pour pri...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-14"
-    },
-    {
-      "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1737/",
-      "date": "2026-12-14",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "De multiples vulnérabilités ont été découvertes dans Xen. Elles permettent à un attaquant de provoquer un déni de service à distance.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-14"
-    },
-    {
-      "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
-      "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
-      "date": "2026-12-14",
-      "source": "cnil.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "Sur Internet, nos traces, nos habitudes et même nos émotions peuvent être utilisées pour tenter de nous manipuler. Avant de croire, cliquer ou partager, prenons le temps de vérifier. La CNIL et VIGINUM publient 8 conseils pratiques pour faire face à cet enjeu de société.",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-14"
     }
   ]
 }

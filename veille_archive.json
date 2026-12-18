@@ -1,8 +1,164 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-12-17",
- "total_articles": 482,
+ "last_updated": "2026-12-18",
+ "total_articles": 494,
  "articles": [
+  {
+   "title": "« On n’arrive même plus à dormir » : Claude a identifié 2,3 millions de pistes de recherche en biologie et Anthropic propose jusqu’à 100 millions de dollars pour les vérifier",
+   "link": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
+   "date": "2026-12-18",
+   "source": "numerama.com",
+   "category": "Souveraineté & RGPD",
+   "summary": "En deux mois, des milliers d’agents IA (Claude) ont passé au crible des données biologiques accessibles à tous. Les chercheurs d’Anthropic en ont tiré 270 hypothèses. Ils proposent désormais de financer les laboratoires qui voudraient les vérifier.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+   "date": "2026-12-18",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-priv...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+   "date": "2026-12-18",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape fl...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+   "link": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072",
+   "date": "2026-12-18",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "SPONSORED EXPLAINER: More threats, unified protection",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Evolution des publications vulnérabilités du CERT-FR (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-053/",
+   "date": "2026-12-17",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Depuis plus de 26 ans, le CERT-FR publie sur son site des avis de sécurité, alertes et bulletins d’actualité destinés à informer des vulnérabilités affectant des logiciels utilisés par ses bénéficiaires. Le CERT-FR a ainsi suivi un nombre croissant de produits (plus de 600 act...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Vulnérabilité dans Drupal (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1741/",
+   "date": "2026-12-17",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "Une vulnérabilité a été découverte dans Drupal. Elle permet à un attaquant de provoquer une atteinte à la confidentialité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Vulnérabilité dans Keycloak (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1744/",
+   "date": "2026-12-17",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Une vulnérabilité a été découverte dans Keycloak. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Multiples vulnérabilités dans les produits Cisco (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1742/",
+   "date": "2026-12-17",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Sécurité & Infrastructure",
+   "summary": "De multiples vulnérabilités ont été découvertes dans les produits Cisco. Elles permettent à un attaquant de provoquer un déni de service à distance et un contournement de la politique de sécurité.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Multiples vulnérabilités dans PHP (17 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1743/",
+   "date": "2026-12-17",
+   "source": "cert.ssi.gouv.fr",
+   "category": "Souveraineté & RGPD",
+   "summary": "De multiples vulnérabilités ont été découvertes dans PHP. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, un déni de service à distance et une atteinte à la confidentialité des données.",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+   "date": "2026-12-17",
+   "source": "feeds.feedburner.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendously exciting and presents numerous areas of opportunities. ...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+   "date": "2026-12-17",
+   "source": "feeds.feedburner.com",
+   "category": "Souveraineté & RGPD",
+   "summary": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation o...",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "title": "From data to intelligence: How HPE AI Factory with NVIDIA turns AI ambition into business advantage",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/17/sponsored-from-data-to-intelligence-how-hpe-ai-factory-with-nvidia-turns-ai-ambition-into-business-advantage/5316786",
+   "date": "2026-12-17",
+   "source": "theregister.com",
+   "category": "Sécurité & Infrastructure",
+   "summary": "SPONSORED FEATURE: Most organizations aren't short of AI ambition. The challenge is to get AI out of the lab and into the business.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-18"
+  },
   {
    "title": "US Justice Department confirms cyberattack amid AI hacking wave",
    "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",

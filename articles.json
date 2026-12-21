@@ -1,8 +1,21 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-12-20",
+  "last_updated": "2026-12-21",
   "total_articles": 12,
   "articles": [
+    {
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "date": "2026-12-21",
+      "source": "feeds.arstechnica.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-21"
+    },
     {
       "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
@@ -143,19 +156,6 @@
       "tags": [
         "Veille RSS",
         "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-18"
-    },
-    {
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
-      "date": "2026-12-18",
-      "source": "feeds.feedburner.com",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-priv...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
       ],
       "added": "2026-12-18"
     }

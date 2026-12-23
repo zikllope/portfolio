@@ -1,163 +1,163 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-12-22",
+  "last_updated": "2026-12-23",
   "total_articles": 12,
   "articles": [
     {
-      "title": "Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde",
-      "link": "https://www.it-connect.fr/dirty-wrap-cve-2026-145930-faille-linux-root/",
+      "title": "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance",
+      "link": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
+      "date": "2026-12-23",
+      "source": "numerama.com",
+      "category": "Souveraineté & RGPD",
+      "summary": "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre elles et glissé plus de 1 600 fausses attaques dans le système de surveillance, pour voir si quelqu’un s’en apercevra...",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "IA locale sur PC et Mac, pourquoi la mémoire compte autant que votre GPU Nvidia",
+      "link": "https://www.zdnet.fr/pratique/ia-locale-sur-pc-et-mac-pourquoi-la-memoire-compte-autant-que-votre-gpu-nvidia-510770.htm#xtor=123456",
+      "date": "2026-12-23",
+      "source": "zdnet.fr",
+      "category": "IA locale & Self-hosting",
+      "summary": "Faire tourner des modèles d'IA hors ligne avec Ollama ou LM Studio réduit vos coûts de tokens et protège vos données. Du simple PC professionnel Copilot+ aux Mac Studio M5 Ultra et GPU Nvidia GeForce RTX 5090, le vrai critère reste le couple capacité et bande passante mémoire.",
+      "tags": [
+        "Veille RSS",
+        "IA locale & Self-hosting"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "date": "2026-12-23",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "date": "2026-12-23",
+      "source": "feeds.feedburner.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leav...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
+      "date": "2026-12-22",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Souveraineté & RGPD",
+      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
+      "date": "2026-12-22",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1747/",
+      "date": "2026-12-22",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans PingIdentity PingAM. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Vulnérabilité dans les produits Vitejs (22 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1749/",
+      "date": "2026-12-22",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans les produits Vitejs. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-23"
+    },
+    {
+      "title": "Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312)",
+      "link": "https://www.it-connect.fr/proxmox-ve-cve-2026-157312-console-acces-root/",
       "date": "2026-12-22",
       "source": "it-connect.fr",
       "category": "IA locale & Self-hosting",
-      "summary": "Dirty Wrap (CVE-2026-145930) permet à un utilisateur local de devenir root sur Linux. Systèmes affectés, correctifs, contournement : voici l'essentiel. Le post Dirty Wrap (CVE-2026-145930) : cette faille Linux donne un accès root en une seconde a été publié sur IT-Connect.",
+      "summary": "Des failles critiques dans Proxmox VE permettent de devenir root sur l'hyperviseur à partir d'une simple console, dont la CVE-2026-157312. Les patchs sont là. Le post Proxmox VE : un simple accès à la console suffit pour prendre le contrôle de l’hyperviseur (CVE-2026-157312) a...",
       "tags": [
         "Veille RSS",
         "IA locale & Self-hosting"
       ],
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
-      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "date": "2026-12-22",
       "source": "bleepingcomputer.com",
       "category": "Sécurité & Infrastructure",
-      "summary": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "summary": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
-      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-      "link": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "date": "2026-12-22",
-      "source": "feeds.feedburner.com",
-      "category": "IA locale & Self-hosting",
-      "summary": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifica...",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
       "tags": [
         "Veille RSS",
-        "IA locale & Self-hosting"
+        "Sécurité & Infrastructure"
       ],
-      "added": "2026-12-22"
+      "added": "2026-12-23"
     },
     {
-      "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
-      "link": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+      "title": "Memory-centric design helps AI data centers work smarter, not harder",
+      "link": "https://www.theregister.com/storage/2026/12/22/partner-content-memory-centric-design-helps-ai-data-centers-work-smarter-not-harder/5317244",
       "date": "2026-12-22",
       "source": "theregister.com",
-      "category": "Souveraineté & RGPD",
-      "summary": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-22"
-    },
-    {
-      "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
-      "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
-      "date": "2026-12-21",
-      "source": "cnil.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-22"
-    },
-    {
-      "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-      "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-      "date": "2026-12-21",
-      "source": "feeds.feedburner.com",
       "category": "Sécurité & Infrastructure",
-      "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An off...",
+      "summary": "PARTNER CONTENT: A new center of gravity",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
       ],
-      "added": "2026-12-22"
-    },
-    {
-      "title": "Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests",
-      "link": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
-      "date": "2026-12-21",
-      "source": "feeds.feedburner.com",
-      "category": "IA locale & Self-hosting",
-      "summary": "Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI's test jobs u...",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-22"
-    },
-    {
-      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "date": "2026-12-21",
-      "source": "feeds.arstechnica.com",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-21"
-    },
-    {
-      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-      "date": "2026-12-19",
-      "source": "feeds.feedburner.com",
-      "category": "Sécurité & Infrastructure",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports ...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "title": "Vulnérabilité dans le noyau Linux (DirtyWrap) (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1746/",
-      "date": "2026-12-18",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Une vulnérabilité a été découverte dans le noyau Linux (DirtyWrap). Elle permet à un attaquant de provoquer une élévation de privilèges.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "title": "Vulnérabilité dans Node.js (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1745/",
-      "date": "2026-12-18",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Une vulnérabilité a été découverte dans Node.js. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance et un déni de service à distance.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-19"
-    },
-    {
-      "title": "Vulnérabilité dans Sonicwall Secure Mobile Access 1000 (18 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-024/",
-      "date": "2026-12-18",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Le 17 décembre 2026, SonicWall a publié un avis de sécurité concernant la vulnérabilité CVE-2026-152654. Celle-ci permet à un attaquant distant non authentifié de contourner le mécanisme d'authentification de l'interface de programmation REST de la console de gestion des appar...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-19"
+      "added": "2026-12-23"
     }
   ]
 }

@@ -1,8 +1,112 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "total_articles": 12,
   "articles": [
+    {
+      "title": "6 astuces pour bien maîtriser votre nouveau smartphone",
+      "link": "https://www.numerama.com/tech/797707-6-astuces-pour-bien-maitriser-votre-nouveau-smartphone.html",
+      "date": "2026-12-25",
+      "source": "numerama.com",
+      "category": "IA locale & Self-hosting",
+      "summary": "On vous a offert un smartphone flambant neuf pour Noël ? Localisation, antivol, sauvegardes, notifications : voici les réglages indispensables pour bien démarrer, sur iPhone comme sur Android.",
+      "tags": [
+        "Veille RSS",
+        "IA locale & Self-hosting"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "date": "2026-12-25",
+      "source": "feeds.feedburner.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatu...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1753/",
+      "date": "2026-12-24",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans Apache Tomcat. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+      "date": "2026-12-24",
+      "source": "cert.ssi.gouv.fr",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnérabilités correspondantes seront publié...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "date": "2026-12-24",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "2026-12-24",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "date": "2026-12-24",
+      "source": "bleepingcomputer.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24",
+      "source": "feeds.feedburner.com",
+      "category": "Sécurité & Infrastructure",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company sa...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-25"
+    },
     {
       "title": "Vulnérabilité dans Evidian Web Access Manager (23 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1751/",
@@ -54,110 +158,6 @@
         "IA locale & Self-hosting"
       ],
       "added": "2026-12-24"
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "date": "2026-12-23",
-      "source": "feeds.feedburner.com",
-      "category": "IA locale & Self-hosting",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it a...",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "date": "2026-12-23",
-      "source": "feeds.feedburner.com",
-      "category": "IA locale & Self-hosting",
-      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to c...",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-24"
-    },
-    {
-      "title": "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance",
-      "link": "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
-      "date": "2026-12-23",
-      "source": "numerama.com",
-      "category": "Souveraineté & RGPD",
-      "summary": "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre elles et glissé plus de 1 600 fausses attaques dans le système de surveillance, pour voir si quelqu’un s’en apercevra...",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "title": "IA locale sur PC et Mac, pourquoi la mémoire compte autant que votre GPU Nvidia",
-      "link": "https://www.zdnet.fr/pratique/ia-locale-sur-pc-et-mac-pourquoi-la-memoire-compte-autant-que-votre-gpu-nvidia-510770.htm#xtor=123456",
-      "date": "2026-12-23",
-      "source": "zdnet.fr",
-      "category": "IA locale & Self-hosting",
-      "summary": "Faire tourner des modèles d'IA hors ligne avec Ollama ou LM Studio réduit vos coûts de tokens et protège vos données. Du simple PC professionnel Copilot+ aux Mac Studio M5 Ultra et GPU Nvidia GeForce RTX 5090, le vrai critère reste le couple capacité et bande passante mémoire.",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
-      "date": "2026-12-23",
-      "source": "bleepingcomputer.com",
-      "category": "Sécurité & Infrastructure",
-      "summary": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "date": "2026-12-23",
-      "source": "feeds.feedburner.com",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leav...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "title": "Multiples vulnérabilités dans les produits Apple (22 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1748/",
-      "date": "2026-12-22",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Souveraineté & RGPD",
-      "summary": "De multiples vulnérabilités ont été découvertes dans les produits Apple. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une atteinte à la confidentialité des données.",
-      "tags": [
-        "Veille RSS",
-        "Souveraineté & RGPD"
-      ],
-      "added": "2026-12-23"
-    },
-    {
-      "title": "Vulnérabilité dans les produits Carel (22 décembre 2026)",
-      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1750/",
-      "date": "2026-12-22",
-      "source": "cert.ssi.gouv.fr",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Une vulnérabilité a été découverte dans les produits Carel. Elle permet à un attaquant de provoquer un contournement de la politique de sécurité.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-23"
     }
   ]
 }

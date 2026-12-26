@@ -1254,11 +1254,11 @@
    "link": "https://www.it-connect.fr/proton-lumo-code-agent-ia-open-source/",
    "date": "2026-12-10",
    "source": "IT-Connect",
-   "category": "Souveraineté & RGPD",
+   "category": "IA locale & Self-hosting",
    "summary": "Proton lance Lumo Code, un agent IA open source pour coder depuis le terminal, présenté comme plus respectueux de la vie privée que Claude Code. Le post Lumo Code : Proton dégaine son agent IA open source face à Claude Code et Codex a été publié sur IT-Connect.",
    "tags": [
     "Veille RSS",
-    "Souveraineté & RGPD"
+    "IA locale & Self-hosting"
    ],
    "added": "2026-12-10",
    "hors_sujet": false
@@ -1660,11 +1660,11 @@
    "link": "https://www.cnil.fr/fr/paname",
    "date": "2026-12-08",
    "source": "CNIL",
-   "category": "Souveraineté & RGPD",
+   "category": "IA locale & Self-hosting",
    "summary": "À l’occasion de la journée Evaluation et sécurité de l’IA de l’INESIA du 7 décembre 2026, la CNIL, Inria, le PEReN et l’ANSSI annoncent la publication de la première version de PANAME, un outil standardisé d’audit des risques de mémorisation de données personnelles pour les ch...",
    "tags": [
     "Veille RSS",
-    "Souveraineté & RGPD"
+    "IA locale & Self-hosting"
    ],
    "added": "2026-12-08",
    "hors_sujet": false
@@ -2528,14 +2528,14 @@
    "link": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
    "date": "2026-12-02",
    "source": "The Register",
-   "category": "IA locale & Self-hosting",
+   "category": "Souveraineté & RGPD",
    "summary": "Kibitizing with Claude doesn't mean you have to surrender your crown jewels",
    "tags": [
     "Veille RSS",
-    "IA locale & Self-hosting"
+    "Souveraineté & RGPD"
    ],
    "added": "2026-12-03",
-   "hors_sujet": true
+   "hors_sujet": false
   },
   {
    "title": "Scientists enlisted gamers to help uncover gut disease links in poop data",
@@ -2668,11 +2668,11 @@
    "link": "https://www.it-connect.fr/appcontrol-2-0-test-nouveautes/",
    "date": "2026-12-01",
    "source": "IT-Connect",
-   "category": "Sécurité & Infrastructure",
+   "category": "Souveraineté & RGPD",
    "summary": "AppControl 2.0 est disponible : surveillance réseau gratuite, éditions Pro et Pro+, fonction Connect. Je vous présente les nouveautés dans cette vidéo. Le post AppControl 2.0 : j’ai testé la nouvelle version du remplaçant du Gestionnaire des tâches de Windows a été publié sur ...",
    "tags": [
     "Veille RSS",
-    "Sécurité & Infrastructure"
+    "Souveraineté & RGPD"
    ],
    "added": "2026-12-01",
    "hors_sujet": true
@@ -4502,14 +4502,14 @@
    "link": "https://www.theregister.com/ai-and-ml/2026/11/17/opting-out-of-gemini-tracking-google-will-still-hold-your-data-20x-longer/5310517",
    "date": "2026-11-17",
    "source": "The Register",
-   "category": "Sécurité & Infrastructure",
+   "category": "Souveraineté & RGPD",
    "summary": "From 72 hours to 2 months in a single quiet announcement. Careful what you ask Google's AI, because it's storing it even if you ask it not to",
    "tags": [
     "Veille RSS",
-    "Sécurité & Infrastructure"
+    "Souveraineté & RGPD"
    ],
    "added": "2026-11-18",
-   "hors_sujet": true
+   "hors_sujet": false
   },
   {
    "title": "Hackers smash 'n' grab AI vendor: Take off with license data of Uber drivers",
@@ -4530,14 +4530,14 @@
    "link": "https://arstechnica.com/ai/2026/11/google-will-let-you-opt-out-of-ai-training-in-gemini-without-losing-your-history/",
    "date": "2026-11-17",
    "source": "Ars Technica",
-   "category": "Sécurité & Infrastructure",
+   "category": "Souveraineté & RGPD",
    "summary": "AI training and chat history will now have separate toggles in the Gemini activity settings.",
    "tags": [
     "Veille RSS",
-    "Sécurité & Infrastructure"
+    "Souveraineté & RGPD"
    ],
    "added": "2026-11-18",
-   "hors_sujet": true
+   "hors_sujet": false
   },
   {
    "title": "Multiples vulnérabilités dans Typo3 (17 novembre 2026)",
@@ -7519,35 +7519,35 @@
     "IA locale & Self-hosting"
    ],
    "added": "2026-10-24",
-   "hors_sujet": true
+   "hors_sujet": false
   },
   {
    "title": "Scaling AI-based Data Processing with Hugging Face + Dask",
    "link": "https://huggingface.co/blog/dask-scaling",
    "date": "2024-10-09",
    "source": "Hugging Face",
-   "category": "Sécurité & Infrastructure",
+   "category": "IA locale & Self-hosting",
    "summary": "",
    "tags": [
     "Veille RSS",
-    "Sécurité & Infrastructure"
+    "IA locale & Self-hosting"
    ],
    "added": "2026-10-24",
-   "hors_sujet": true
+   "hors_sujet": false
   },
   {
    "title": "Ethics and Society Newsletter #6: Building Better AI: The Importance of Data Quality",
    "link": "https://huggingface.co/blog/ethics-soc-6",
    "date": "2024-06-24",
    "source": "Hugging Face",
-   "category": "Sécurité & Infrastructure",
+   "category": "IA locale & Self-hosting",
    "summary": "",
    "tags": [
     "Veille RSS",
-    "Sécurité & Infrastructure"
+    "IA locale & Self-hosting"
    ],
    "added": "2026-10-24",
-   "hors_sujet": true
+   "hors_sujet": false
   }
  ]
 }

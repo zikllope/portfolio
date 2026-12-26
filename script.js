@@ -77,26 +77,6 @@ const MODALS = {
     ],
     skills: [E5.pat, E5.dev]
   },
-  "proj-homelab": {
-    title: "Homelab IA local : RAG, Ollama et API FastAPI",
-    badge: "Personnel / Homelab",
-    desc: "Deux anciennes tours remises en état sous Linux pour héberger une IA en local, qui répond à partir de mes propres documents sans les envoyer à un service cloud.",
-    tech: ["Linux", "Docker / Docker Compose", "Ollama", "RAG", "ChromaDB", "BGE-M3", "Reranker", "FastAPI"],
-    missions: [
-      "Remettre en état deux tours et installer Linux",
-      "Héberger des modèles d'IA avec Ollama",
-      "Mettre en place un RAG exposé par une API FastAPI",
-      "Mettre en place des agents IA exécutés en local",
-      "Sécuriser l'accès (pare-feu UFW, SSH)",
-      "Documenter et maintenir les services"
-    ],
-    sections: [
-      { title: "Architecture simplifiée", diagram: "Machine services (Ubuntu, Docker)\n        │ requêtes HTTP\n        ▼\nMachine IA (Debian 12)\n ├─ API FastAPI (Docker)\n ├─ ChromaDB + reranker\n └─ Ollama (natif)" },
-      { title: "Pipeline RAG", ordered: true, items: ["Vectorisation des documents (BGE-M3) et stockage dans ChromaDB", "Recherche des 7 passages les plus proches", "Reclassement par BGE-Reranker-v2-m3, seuil de pertinence 0,30", "Maximum 3 passages transmis au modèle (Qwen 2.5 Coder)", "Si rien de pertinent : réponse « Information absente des documents. »"] },
-      { title: "Lien avec ma veille", text: "Ce homelab est à l'origine de mon sujet de veille : héberger l'IA et les données en local pour en garder la maîtrise." }
-    ],
-    skills: ["Intégration d'un LLM dans une API", "RAG", "Administration Linux", "Conteneurisation", "Accès distant sécurisé"]
-  },
   "s2-sup": {
     title: "Script de supervision réseau",
     badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
@@ -129,98 +109,85 @@ const MODALS = {
     missions: ["Terminer la campagne des 60 iPhone : mises à jour iOS, configuration, remise", "Contacter les collaborateurs et planifier les remises", "Récupérer et réinitialiser les anciens appareils", "Préparer des iPhone 16e pour des collaborateurs internes", "Remplacer un téléphone défaillant et réinitialiser l’ancien", "Diagnostiquer des postes et demander des interventions sous garantie au SAV HP"],
     skills: [E5.pat, E5.inc, E5.srv]
   },
+  "proj-rag": {
+    title: "Moteur RAG local",
+    badge: "Personnel",
+    desc: "Une IA qui répond à partir de mes propres documents, sans les envoyer dans le cloud.",
+    tech: ["RAG", "ChromaDB", "BGE-M3", "Reranker"],
+    missions: ["Vectoriser les documents avec BGE-M3 et les stocker dans ChromaDB", "Retrouver les passages proches puis les reclasser avec un reranker", "Répondre « Information absente des documents » si rien n’est pertinent"],
+    skills: ["RAG", "ChromaDB", "BGE-M3", "Reranker"]
+  },
+  "proj-api": {
+    title: "API IA avec FastAPI",
+    badge: "Personnel",
+    desc: "L’interface qui permet d’interroger mon système d’IA locale depuis une autre application.",
+    tech: ["Python", "FastAPI", "Docker"],
+    missions: ["Exposer le moteur RAG par une API FastAPI", "Exécuter l’API dans un conteneur Docker", "Relier l’API à Ollama sur la même machine"],
+    skills: ["Python", "FastAPI", "Docker"]
+  },
+  "proj-agents": {
+    title: "Orchestration d’agents IA avec Hermes",
+    badge: "Personnel",
+    desc: "Organisation d’agents IA avec Hermes, en complément de mes modèles locaux.",
+    tech: ["Agents IA", "Hermes", "LLM"],
+    missions: ["Orchestrer des agents IA avec Hermes"],
+    skills: ["Agents IA", "Hermes", "LLM"]
+  },
+  "proj-llm": {
+    title: "Plateforme de modèles LLM locaux",
+    badge: "Personnel",
+    desc: "Des modèles de langage hébergés chez moi avec Ollama.",
+    tech: ["Ollama", "LLM", "Linux"],
+    missions: ["Héberger des modèles avec Ollama", "Utiliser qwen2.5-coder:7b, deepseek-r1:8b, dolphin-mistral:7b et bge-m3", "Adapter le choix des modèles aux ressources de la machine"],
+    skills: ["Ollama", "LLM", "Linux"]
+  },
+  "proj-homelab": {
+    title: "Infrastructure du homelab",
+    badge: "Personnel",
+    desc: "Deux anciennes tours remises en état sous Linux, qui hébergent mes services d’IA.",
+    tech: ["Debian / Ubuntu", "Docker Compose", "UFW", "SSH"],
+    missions: ["Remettre en état deux tours et installer Linux", "Déployer les services avec Docker Compose", "Sécuriser l’accès (pare-feu UFW, SSH)", "Documenter et maintenir les services"],
+    skills: ["Debian / Ubuntu", "Docker Compose", "UFW", "SSH"]
+  },
+  "proj-jarvis": {
+    title: "Projet Jarvis",
+    badge: "Personnel",
+    desc: "Projet personnel autour de l’intelligence artificielle.",
+    tech: ["IA", "Projet personnel"],
+    missions: ["Présentation détaillée à venir"],
+    skills: ["IA", "Projet personnel"]
+  },
   "proj-veille": {
-    title: "Veille technologique automatisée en Python",
-    badge: "Portfolio",
-    desc: "Collecte, filtrage et publication quotidienne d’articles depuis des flux RSS.",
-    tech: ["Python", "RSS", "JSON", "GitHub Actions"],
+    title: "Veille technologique automatisée",
+    badge: "Personnel",
+    desc: "Collecte, tri et publication quotidienne d’articles depuis des flux RSS.",
+    tech: ["Python", "RSS", "GitHub Actions"],
     missions: ["Lire les flux et normaliser les dates", "Filtrer et classer les articles par axe", "Archiver et publier automatiquement chaque jour"],
-    skills: [E5.web, E5.dev]
+    skills: ["Python", "RSS", "GitHub Actions"]
   },
-  "proj-ws": {
-    title: "Maquette Windows Server 2025",
+  "proj-supervision": {
+    title: "Script de supervision réseau",
+    badge: "Stage 2e année",
+    desc: "Ping en continu, alerte après plusieurs échecs et journal des coupures.",
+    tech: ["PowerShell", "Python", "Réseau"],
+    missions: ["Écrire avec l’aide de l’IA, et comprendre, des scripts de supervision", "Alerter après 4 délais dépassés consécutifs", "Enregistrer les événements dans un fichier texte"],
+    skills: ["PowerShell", "Python", "Réseau"]
+  },
+  "proj-portfolio": {
+    title: "Portfolio web personnel",
+    badge: "Personnel",
+    desc: "Ce site : mes stages, mes projets, mon tableau E5 et ma veille.",
+    tech: ["HTML / CSS", "JavaScript", "GitHub Pages"],
+    missions: ["Concevoir et faire évoluer le site", "Le publier avec GitHub Pages", "Y afficher la veille mise à jour chaque jour"],
+    skills: ["HTML / CSS", "JavaScript", "GitHub Pages"]
+  },
+  "proj-tp": {
+    title: "Travaux pratiques BTS SIO",
     badge: "Formation BTS",
-    desc: "Domaine paris.louvre sous VirtualBox en réseau isolé.",
-    tech: ["Windows Server 2025", "AD DS", "DNS", "DHCP", "VirtualBox", "GLPI"],
-    missions: ["Installer un contrôleur de domaine avec DNS et DHCP", "Mettre en place un serveur de fichiers, des UO et des groupes de sécurité", "Documenter le plan, le journal et les décisions"],
-    skills: [E5.pat, E5.srv]
-  },
-  "proj-ia": {
-    title: "Serveur d’IA sécurisé",
-    badge: "Formation BTS",
-    desc: "Deux VM Linux sur réseau NAT avec un service Ollama.",
-    tech: ["Linux", "Ollama", "SSH", "VLAN"],
-    missions: ["Durcir le système (SSH par clé)", "Installer Ollama sur la VM back-end", "Établir un plan d’adressage par VLAN"],
-    skills: [E5.pat, E5.srv]
-  },
-  "proj-powershell": {
-    title: "Automatisation Active Directory par script PowerShell (gestion-eleves.ps1)",
-    badge: "TP SISR",
-    desc: "Script de provisionnement massif de comptes utilisateurs dans un annuaire Active Directory à partir d'un fichier CSV.",
-    tech: ["PowerShell", "Active Directory", "Windows Server", "Import CSV", "Automatisation"],
-    missions: [
-      "Créer dynamiquement l'arborescence des unités d'organisation",
-      "Générer les identifiants et mots de passe temporaires",
-      "Affecter automatiquement les comptes aux groupes de sécurité",
-      "Journaliser les actions dans un fichier de log horodaté"
-    ],
-    sections: [
-      { title: "Fonctionnement du script", ordered: true, items: ["Lecture du fichier CSV (une ligne par utilisateur)", "Création des unités d'organisation manquantes", "Génération de l'identifiant et d'un mot de passe temporaire", "Création du compte Active Directory et ajout aux groupes de sécurité", "Écriture d'une ligne horodatée dans le journal"] },
-      { title: "Intérêt", text: "Remplace des dizaines de créations manuelles, source d'erreurs, par une opération reproductible et tracée." }
-    ],
-    skills: [E5.pat, E5.srv]
-  },
-  "proj-vlan": {
-    title: "Architecture réseau d'entreprise, VLAN & trunking 802.1Q",
-    badge: "AP / Réseau",
-    desc: "Modélisation et simulation d'une infrastructure d'entreprise sous Cisco Packet Tracer.",
-    tech: ["Cisco Packet Tracer", "VLAN", "Trunk 802.1Q", "Routage inter-VLAN", "Switching"],
-    missions: [
-      "Segmenter le réseau par VLAN selon les services",
-      "Configurer le trunking inter-switchs (IEEE 802.1Q)",
-      "Résoudre un conflit CDP (Native VLAN Mismatch)",
-      "Mettre en place le routage inter-VLAN (Router-on-a-Stick)",
-      "Sécuriser les ports d'accès avec Port-Security contre l'usurpation MAC"
-    ],
-    sections: [
-      { title: "Schéma logique", diagram: "Routeur ── sous-interfaces 802.1Q (Router-on-a-Stick)\n   │ trunk\nSwitch ══ trunk 802.1Q ══ Switch\n   │ ports d'accès      │ ports d'accès\n VLAN service A       VLAN service B" },
-      { title: "Points techniques", items: ["Native VLAN Mismatch : détecté via CDP, corrigé en alignant le VLAN natif des deux extrémités du trunk", "Router-on-a-Stick : une sous-interface par VLAN pour le routage inter-VLAN", "Port-Security : limite les adresses MAC par port contre l'usurpation"] }
-    ],
-    skills: [E5.pat, E5.inc]
-  },
-  "proj-glpi": {
-    title: "Déploiement et sécurisation d'un serveur ITSM GLPI sous Debian",
-    badge: "TP SISR",
-    desc: "Installation et configuration de GLPI, solution de gestion de parc et d'incidents, sur une machine virtuelle Debian.",
-    tech: ["Debian", "GLPI", "Apache / PHP 8.4", "MariaDB", "ITSM"],
-    missions: [
-      "Déployer la pile LAMP (Apache, MariaDB, PHP 8.4)",
-      "Résoudre les problèmes de compatibilité PHP et de liens symboliques",
-      "Sécuriser le DocumentRoot Apache",
-      "Paramétrer les entités, profils techniciens, catégories de tickets et inventaire"
-    ],
-    sections: [
-      { title: "Pile applicative", diagram: "Navigateur ──► Apache ──► PHP 8.4 ──► GLPI\n                              └──► MariaDB" },
-      { title: "Difficultés résolues", items: ["Compatibilité de GLPI avec PHP 8.4", "Liens symboliques et DocumentRoot Apache, restreint pour ne pas exposer les fichiers internes"] }
-    ],
-    skills: [E5.inc, E5.srv]
-  },
-  "proj-pki": {
-    title: "Conception d'une architecture sécurisée PKI, DMZ & filtrage réseau",
-    badge: "Cybersécurité",
-    desc: "Dossier d'architecture technique de cybersécurité pour une infrastructure d'organisation.",
-    tech: ["PKI / X.509", "DMZ", "Pare-feu", "Matrice de flux"],
-    missions: [
-      "Définir une autorité de certification à deux niveaux (racine hors-ligne et autorité émettrice)",
-      "Sécuriser les flux internes via des certificats X.509",
-      "Concevoir une DMZ pour isoler les serveurs exposés à Internet",
-      "Rédiger les matrices de filtrage pare-feu inter-VLAN"
-    ],
-    sections: [
-      { title: "Hiérarchie de certification", diagram: "CA racine (hors ligne)\n   └─ CA émettrice (en ligne)\n        └─ certificats X.509 des serveurs et services internes" },
-      { title: "Principes retenus", items: ["Racine hors ligne : sa clé n'est pas exposée en cas de compromission du réseau", "DMZ : les serveurs exposés à Internet sont isolés du réseau interne", "Matrices de flux : seuls les flux nécessaires entre VLAN sont autorisés"] }
-    ],
-    skills: [E5.pat, E5.dev]
+    desc: "Windows Server, serveur d’IA sécurisé, PowerShell, réseau, GLPI et cybersécurité.",
+    tech: ["Windows Server", "Linux", "Réseau", "Cybersécurité"],
+    missions: ["Maquette Windows Server 2025 : AD DS, DNS, DHCP, serveur de fichiers", "Serveur d’IA sécurisé : SSH par clé, Ollama, plan d’adressage par VLAN", "Script PowerShell de création de comptes Active Directory depuis un CSV", "VLAN, trunking 802.1Q et routage inter-VLAN sous Cisco Packet Tracer", "Installation de GLPI sous Debian", "Conception d’une architecture PKI et DMZ"],
+    skills: ["Windows Server", "Linux", "Réseau", "Cybersécurité"]
   }
 };
 
@@ -404,66 +371,58 @@ function renderVeilleArticles(articles, targetId = "veille-articles") {
     card.appendChild(header);
     card.appendChild(h4);
     card.appendChild(p);
-    if (art.note) {
-      const n = document.createElement("p");
-      n.className = "veille-note";
-      const b = document.createElement("strong");
-      b.textContent = "Mon analyse : ";
-      n.append(b, art.note);
-      card.appendChild(n);
-    }
     card.appendChild(tagsRow);
     container.appendChild(card);
   });
 }
 
+const VEILLE_VISIBLE = 6;
+let veilleArticles = [];
+let veilleCategorie = "all";
+let veilleTout = false;
+
+function afficherVeille() {
+  if (!veilleArticles.length) return;
+  const liste = veilleArticles.filter((a) => veilleCategorie === "all" || a.category === veilleCategorie);
+  renderVeilleArticles(veilleTout ? liste : liste.slice(0, VEILLE_VISIBLE));
+  const bouton = document.getElementById("veille-more");
+  bouton.hidden = liste.length <= VEILLE_VISIBLE;
+  bouton.textContent = veilleTout ? "Réduire la liste" : `Voir tous les articles (${liste.length})`;
+}
+
 function filterVeille(category) {
-  const cards = document.querySelectorAll("#veille .veille-card");
-  cards.forEach((card) => {
-    const cardCat = card.getAttribute("data-category");
-    card.hidden = !(category === "all" || cardCat === category);
-  });
+  veilleCategorie = category;
+  veilleTout = false;
   document.querySelectorAll("[data-veille-filter]").forEach((btn) => {
     const active = btn.getAttribute("data-veille-filter") === category;
     btn.classList.toggle("is-active", active);
     btn.setAttribute("aria-pressed", active ? "true" : "false");
   });
+  afficherVeille();
 }
 
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll("[data-veille-filter]").forEach((btn) => {
     btn.addEventListener("click", () => filterVeille(btn.getAttribute("data-veille-filter")));
   });
+  document.getElementById("veille-more").addEventListener("click", () => {
+    veilleTout = !veilleTout;
+    afficherVeille();
+    if (!veilleTout) document.getElementById("veille-articles").scrollIntoView({ block: "nearest" });
+  });
 
-  fetch("annotations.json")
-    .then((res) => (res.ok ? res.json() : null))
-    .then((data) => {
-      if (!data || !data.articles.length) return;
-      renderVeilleArticles(data.articles, "veille-selection");
-      document.getElementById("veille-selection-wrap").hidden = false;
-      const active = document.querySelector("[data-veille-filter].is-active");
-      filterVeille(active ? active.dataset.veilleFilter : "all");
-    })
-    .catch(() => {});
-
-  fetch("articles.json")
+  fetch("veille_archive.json")
     .then((res) => {
-      if (!res.ok) throw new Error("Fichier articles.json indisponible");
+      if (!res.ok) throw new Error("Fichier veille_archive.json indisponible");
       return res.json();
     })
     .then((data) => {
-      if (!data || !Array.isArray(data.articles) || !data.articles.length) return;
-      renderVeilleArticles(data.articles);
+      veilleArticles = data.articles.filter((a) => !a.hors_sujet);
       const badge = document.getElementById("veille-sync-badge");
-      if (badge && data.last_updated) {
-        badge.textContent = `Actualisé le ${formatVeilleDate(data.last_updated)}`;
-      }
-      const active = document.querySelector("[data-veille-filter].is-active");
-      filterVeille(active ? active.dataset.veilleFilter : "all");
+      if (badge && data.last_updated) badge.textContent = `Actualisé le ${formatVeilleDate(data.last_updated)}`;
+      afficherVeille();
     })
-    .catch((err) => {
-      console.log("Mode affichage statique actif :", err.message);
-    });
+    .catch((err) => console.log("Mode affichage statique actif :", err.message));
 });
 
 (function initNav() {

@@ -14,8 +14,11 @@ TRUSTED = ("cert.ssi.gouv.fr", "cnil.fr", "privacyguides.org")  # pertinents san
 CTX_KW = [r"\bia\b", r"\bai\b", r"\bllm", r"intelligence artificielle", r"chatgpt", r"openai", r"copilot", r"\blocal", r"on-?prem",
           r"self-?host", r"homelab", r"home lab", r"open.?source", r"ollama", r"llama", r"\bcloud\b", r"docker", r"linux", r"proxmox"]
 SEC = [r"vuln[ée]rabilit", r"vulnerabilit", r"\bfaille", r"\bflaws?\b", r"cve-\d", r"exploit", r"ransomware", r"rançongiciel", r"malware", r"breach", r"hack", r"attack", r"backdoor", r"phishing", r"chiffrement", r"encrypt", r"pare-feu", r"firewall", r"sauvegarde", r"\bbackup", r"zero.?day", r"fuite de données", r"data leak"]
-LOCAL = [r"ollama", r"llama\.cpp", r"\bvllm\b", r"\bia locale\b", r"\blocal (llms?|ai|models?)\b", r"\bllms? locaux", r"mod[èe]les? locaux", r"self-?host", r"homelab", r"auto-?h[ée]berg", r"open.?weights?", r"\b(llms?|ai|ia)\b.{0,40}(en local|on-?prem|locally)"]
-SOVEREIGN = [r"\brgpd\b", r"\bgdpr\b", r"souverain", r"sovereign", r"cloud act", r"données (personnelles|à caractère personnel)", r"personal data", r"vie priv[ée]e", r"\bprivacy\b", r"data protection", r"protection des données"]
+LOCAL = [r"ollama", r"llama", r"lm studio", r"gguf", r"\bvllm\b", r"\bia locale\b", r"self-?host", r"homelab", r"auto-?h[ée]berg", r"on-?device", r"open.?weights?",
+         r"\blocal (llms?|ai|models?|inference)\b", r"\bllms?\b", r"\bslms?\b", r"mod[èe]les? (de langage|locaux|d.ia|open.?source|ouverts?)", r"open(.source)? (ai )?models?",
+         r"quantiz", r"quantifi", r"inf[ée]rence", r"fine.?tun", r"embeddings?\b", r"\brag\b", r"\b(ai|ia)\b.{0,40}(en local|on-?prem|locally|open.?source|hors ligne|offline)", r"open.?source.{0,30}\b(ai|ia)\b"]
+LOCAL_SOURCES = ("Hugging Face", "selfh.st")  # flux consacrés aux modèles ouverts et à l'auto-hébergement
+SOVEREIGN = [r"\brgpd\b", r"\bgdpr\b", r"souverain", r"sovereign", r"cloud act", r"données (personnelles|à caractère personnel)", r"personal data", r"vie priv[ée]e", r"\bprivacy\b", r"data protection", r"protection des données", r"vos données", r"your data", r"collecte de données", r"data (collection|retention|residency)", r"tracking", r"pistage", r"age verification", r"v[ée]rification d.[âa]ge"]
 EXCLUDE = [r"rapport social unique", r"études scientifiques", r"salon des maires", r"astuces", r"bons? plans?", r"\bpromo", r"black friday", r"recrute", r"offre d.emploi"]
 CAT_LOCAL, CAT_SOV, CAT_SEC = "IA locale & Self-hosting", "Souveraineté & RGPD", "Sécurité & Infrastructure"
 SOURCES = {"feeds.feedburner.com": "The Hacker News", "thehackernews.com": "The Hacker News", "cert.ssi.gouv.fr": "CERT-FR", "cert.cyber.gouv.fr": "CERT-FR", "cnil.fr": "CNIL", "it-connect.fr": "IT-Connect", "numerama.com": "Numerama", "zdnet.fr": "ZDNet", "bleepingcomputer.com": "BleepingComputer", "theregister.com": "The Register", "privacyguides.org": "Privacy Guides", "arstechnica.com": "Ars Technica", "feeds.arstechnica.com": "Ars Technica", "huggingface.co": "Hugging Face", "selfh.st": "selfh.st"}
@@ -23,20 +26,23 @@ SOURCES = {"feeds.feedburner.com": "The Hacker News", "thehackernews.com": "The 
 def has(pats, text): return any(re.search(p, text) for p in pats)
 def clean(t): return " ".join(re.sub(r"<.*?>", "", t or "").replace("&amp;", "&").replace("&quot;", '"').replace("&#39;", "'").replace("&nbsp;", " ").split())
 def source_name(s): return SOURCES.get(s, s)
-def category(title, summary=""):
+def category(title, summary="", source=""):
     """Retourne l'axe de veille, ou None si l'article est hors sujet. Le titre prime sur le résumé ;
     une faille reste classée en sécurité même si elle concerne Linux ou un outil auto-hébergé."""
     t, s = title.lower(), summary.lower()
     if has(EXCLUDE, t): return None
-    for text in (t, s):
-        if has(SEC, text): return CAT_SEC
-        if has(LOCAL, text): return CAT_LOCAL
-        if has(SOVEREIGN, text): return CAT_SOV
+    if has(SEC, t): return CAT_SEC
+    if has(LOCAL, t): return CAT_LOCAL
+    if has(SOVEREIGN, t): return CAT_SOV
+    if source in LOCAL_SOURCES: return CAT_LOCAL
+    if has(SEC, s): return CAT_SEC
+    if has(SOVEREIGN[:11], s): return CAT_SOV  # résumé : termes forts uniquement
+    if has(LOCAL, s): return CAT_LOCAL
     return None
 
 def reclassify(a):
     a["source"] = source_name(a["source"])
-    cat = category(a["title"], a.get("summary", ""))
+    cat = category(a["title"], a.get("summary", ""), a["source"])
     a["hors_sujet"] = cat is None
     if cat:
         a["category"] = cat
@@ -66,9 +72,9 @@ def fetch_feed(url):
     for title, link, desc, date in rows:
         text = f"{title} {clean(desc)}".lower()
         summary = clean(desc)
-        cat = category(clean(title), summary)
+        cat = category(clean(title), summary, source_name(host))
         if cat is None: continue
-        if not (host in TRUSTED or has(CTX_KW, text)): continue
+        if not (host in TRUSTED or source_name(host) in LOCAL_SOURCES or has(CTX_KW, text)): continue
         out.append({"title": clean(title), "link": link.strip(), "date": iso_date(date), "source": source_name(host),
                     "category": cat, "summary": summary[:277] + "..." if len(summary) > 280 else summary,
                     "tags": ["Veille RSS", cat]})

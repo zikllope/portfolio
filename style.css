@@ -1511,6 +1511,9 @@ nav {
 
 /* Stages par année, mots-clés d'accueil, annotations de veille */
 .stage-year { font-size: 1.4rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--navy); margin: 40px 0 16px; }
-.hero-tags { margin: -12px 0 22px; }
-.veille-note { border-left: 3px solid var(--accent); padding-left: 10px; color: var(--text); }
-#veille-selection { margin-bottom: 32px; }
+/* Veille et projets : aucune case vide en fin de rangée */
+.veille-grid { display: flex; flex-wrap: wrap; }
+.veille-grid > * { flex: 1 1 280px; min-width: 0; }
+.veille-more { text-align: center; margin: 4px 0 28px; }
+.veille-more button { border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.veille-more button[hidden] { display: none; }

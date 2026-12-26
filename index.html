@@ -76,7 +76,6 @@
           avec pour objectif de devenir ingénieur en IA. Sur mon homelab, je fais tourner une IA locale : Linux, Docker, Ollama, RAG et API FastAPI.
           Mes compétences en infrastructure m’aident à déployer et exploiter ces services.
         </p>
-        <div class="tags-row hero-tags"><span class="tag">IA locale</span><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Docker</span><span class="tag">Linux</span></div>
 
         <p class="hero-seek">Recherche d’une alternance en développement et intelligence artificielle – rentrée 2027. <a href="#contact">Me contacter</a></p>
 
@@ -91,7 +90,7 @@
             <div class="stat-l">Semaines de stage</div>
           </div>
           <div>
-            <div class="stat-n">8+</div>
+            <div class="stat-n">10</div>
             <div class="stat-l">Projets &amp; Réalisations</div>
           </div>
           <div>
@@ -856,101 +855,117 @@
     <p class="section-label">Réalisations techniques</p>
     <h2 class="section-title">Projets Personnels, Homelab &amp; Formation</h2>
     <p class="section-intro">
-      Ensemble de mes projets d'infrastructure menés en autonomie au sein de mon Homelab
-      ainsi que les travaux pratiques approfondis réalisés en formation BTS SIO SISR.
+      Mes projets personnels autour de l’IA et du développement, puis mes travaux pratiques de BTS SIO.
     </p>
 
     <div class="projets-list">
 
-      <!-- Projet Phare : Homelab & Serveur Agents IA -->
-      <article class="pcard featured" data-modal="proj-homelab" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=640&amp;q=80" alt="Photo d’illustration : Baie de serveurs" loading="lazy" decoding="async"></div>
+      <article class="pcard" data-modal="proj-rag" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=640&amp;q=80" alt="Photo d’illustration : Moteur RAG local" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
-          <span class="projet-badge vert">Personnel / Homelab</span>
-          <h4>Homelab IA local : RAG, Ollama et API FastAPI</h4>
-          <p>Deux anciennes tours remises en état sous Linux : des modèles d’IA tournent en local et répondent à partir de mes propres documents, via une API.</p>
-          <div class="tags-row"><span class="tag">Ollama</span><span class="tag">RAG</span><span class="tag">Agents IA</span><span class="tag">FastAPI</span><span class="tag">Linux / Docker</span></div>
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Moteur RAG local</h4>
+          <p>Une IA qui répond à partir de mes propres documents, sans les envoyer dans le cloud.</p>
+          <div class="tags-row"><span class="tag">RAG</span><span class="tag">ChromaDB</span><span class="tag">BGE-M3</span><span class="tag">Reranker</span></div>
           <span class="projet-more">Voir le détail</span>
         </div>
       </article>
 
-            <article class="pcard" data-modal="proj-veille" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.pexels.com/photos/5223887/pexels-photo-5223887.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Code coloré sur un écran" loading="lazy" decoding="async"></div>
+      <article class="pcard" data-modal="proj-api" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=640&amp;q=80" alt="Photo d’illustration : API IA avec FastAPI" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
-          <span class="projet-badge">Portfolio</span>
-          <h4>Veille technologique automatisée en Python</h4>
-          <p>Collecte, filtrage et publication quotidienne d’articles depuis des flux RSS.</p>
+          <span class="projet-badge vert">Personnel</span>
+          <h4>API IA avec FastAPI</h4>
+          <p>L’interface qui permet d’interroger mon système d’IA locale depuis une autre application.</p>
+          <div class="tags-row"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Docker</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-agents" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/8636589/pexels-photo-8636589.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Orchestration d’agents IA avec Hermes" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Orchestration d’agents IA avec Hermes</h4>
+          <p>Organisation d’agents IA avec Hermes, en complément de mes modèles locaux.</p>
+          <div class="tags-row"><span class="tag">Agents IA</span><span class="tag">Hermes</span><span class="tag">LLM</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-llm" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Plateforme de modèles LLM locaux" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Plateforme de modèles LLM locaux</h4>
+          <p>Des modèles de langage hébergés chez moi avec Ollama.</p>
+          <div class="tags-row"><span class="tag">Ollama</span><span class="tag">LLM</span><span class="tag">Linux</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-homelab" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=640&amp;q=80" alt="Photo d’illustration : Infrastructure du homelab" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Infrastructure du homelab</h4>
+          <p>Deux anciennes tours remises en état sous Linux, qui hébergent mes services d’IA.</p>
+          <div class="tags-row"><span class="tag">Debian / Ubuntu</span><span class="tag">Docker Compose</span><span class="tag">UFW</span><span class="tag">SSH</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-jarvis" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=640&amp;q=80" alt="Photo d’illustration : Projet Jarvis" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Projet Jarvis</h4>
+          <p>Projet personnel autour de l’intelligence artificielle.</p>
+          <div class="tags-row"><span class="tag">IA</span><span class="tag">Projet personnel</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-veille" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/5223887/pexels-photo-5223887.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Veille technologique automatisée" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Veille technologique automatisée</h4>
+          <p>Collecte, tri et publication quotidienne d’articles depuis des flux RSS.</p>
           <div class="tags-row"><span class="tag">Python</span><span class="tag">RSS</span><span class="tag">GitHub Actions</span></div>
           <span class="projet-more">Voir le détail</span>
         </div>
       </article>
 
-      <article class="pcard" data-modal="proj-ws" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.pexels.com/photos/8636589/pexels-photo-8636589.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Poste de travail avec écrans" loading="lazy" decoding="async"></div>
+      <article class="pcard" data-modal="proj-supervision" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/6804586/pexels-photo-6804586.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Script de supervision réseau" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Stage 2e année</span>
+          <h4>Script de supervision réseau</h4>
+          <p>Ping en continu, alerte après plusieurs échecs et journal des coupures.</p>
+          <div class="tags-row"><span class="tag">PowerShell</span><span class="tag">Python</span><span class="tag">Réseau</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-portfolio" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/34804020/pexels-photo-34804020.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Portfolio web personnel" loading="lazy" decoding="async"></div>
+        <div class="pcard-body">
+          <span class="projet-badge vert">Personnel</span>
+          <h4>Portfolio web personnel</h4>
+          <p>Ce site : mes stages, mes projets, mon tableau E5 et ma veille.</p>
+          <div class="tags-row"><span class="tag">HTML / CSS</span><span class="tag">JavaScript</span><span class="tag">GitHub Pages</span></div>
+          <span class="projet-more">Voir le détail</span>
+        </div>
+      </article>
+
+      <article class="pcard" data-modal="proj-tp" role="button" tabindex="0" aria-haspopup="dialog">
+        <div class="pcard-media"><img src="https://images.pexels.com/photos/4678283/pexels-photo-4678283.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Travaux pratiques BTS SIO" loading="lazy" decoding="async"></div>
         <div class="pcard-body">
           <span class="projet-badge">Formation BTS</span>
-          <h4>Maquette Windows Server 2025</h4>
-          <p>Domaine en réseau isolé sous VirtualBox : annuaire, DNS, DHCP et serveur de fichiers.</p>
-          <div class="tags-row"><span class="tag">Windows Server 2025</span><span class="tag">AD DS</span><span class="tag">VirtualBox</span></div>
-          <span class="projet-more">Voir le détail</span>
-        </div>
-      </article>
-
-      <article class="pcard" data-modal="proj-ia" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Technicien en salle serveur" loading="lazy" decoding="async"></div>
-        <div class="pcard-body">
-          <span class="projet-badge">Formation BTS</span>
-          <h4>Serveur d’IA sécurisé</h4>
-          <p>Deux VM Linux durcies, service Ollama côté back-end et plan d’adressage par VLAN.</p>
-          <div class="tags-row"><span class="tag">Linux</span><span class="tag">Ollama</span><span class="tag">SSH</span></div>
-          <span class="projet-more">Voir le détail</span>
-        </div>
-      </article>
-
-      <!-- Projet 2 : Automatisation PowerShell Active Directory -->
-      <article class="pcard" data-modal="proj-powershell" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=640&amp;q=80" alt="Photo d’illustration : Lignes de code" loading="lazy" decoding="async"></div>
-        <div class="pcard-body">
-          <span class="projet-badge">TP SISR</span>
-          <h4>Automatisation Active Directory par script PowerShell (gestion-eleves.ps1)</h4>
-          <p>Script de provisionnement massif de comptes utilisateurs dans un annuaire Active Directory à partir d'un fichier CSV.</p>
-          <div class="tags-row"><span class="tag">PowerShell</span><span class="tag">Active Directory</span><span class="tag">Windows Server</span></div>
-          <span class="projet-more">Voir le détail</span>
-        </div>
-      </article>
-
-      <!-- Projet 3 : Architecture réseau Cisco Packet Tracer -->
-      <article class="pcard" data-modal="proj-vlan" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.pexels.com/photos/6804586/pexels-photo-6804586.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640" alt="Photo d’illustration : Branchement de câbles réseau" loading="lazy" decoding="async"></div>
-        <div class="pcard-body">
-          <span class="projet-badge">AP / Réseau</span>
-          <h4>Architecture réseau d'entreprise, VLAN &amp; Trunking 802.1Q</h4>
-          <p>Modélisation et simulation d'une infrastructure d'entreprise sous Cisco Packet Tracer.</p>
-          <div class="tags-row"><span class="tag">Cisco Packet Tracer</span><span class="tag">VLAN</span><span class="tag">Trunk 802.1Q</span></div>
-          <span class="projet-more">Voir le détail</span>
-        </div>
-      </article>
-
-      <!-- Projet 4 : Serveur GLPI Debian -->
-      <article class="pcard" data-modal="proj-glpi" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=640&amp;q=80" alt="Photo d’illustration : Développement serveur" loading="lazy" decoding="async"></div>
-        <div class="pcard-body">
-          <span class="projet-badge">TP SISR</span>
-          <h4>Déploiement et sécurisation d'un serveur ITSM GLPI sous Debian</h4>
-          <p>Installation et configuration de GLPI, solution de gestion de parc et d'incidents, sur une machine virtuelle Debian.</p>
-          <div class="tags-row"><span class="tag">Debian</span><span class="tag">GLPI</span><span class="tag">Apache / PHP 8.4</span></div>
-          <span class="projet-more">Voir le détail</span>
-        </div>
-      </article>
-
-      <!-- Projet 5 : Architecture Cybersécurité PKI & DMZ -->
-      <article class="pcard" data-modal="proj-pki" role="button" tabindex="0" aria-haspopup="dialog">
-        <div class="pcard-media"><img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=640&amp;q=80" alt="Photo d’illustration : Sécurité informatique" loading="lazy" decoding="async"></div>
-        <div class="pcard-body">
-          <span class="projet-badge">Cybersécurité</span>
-          <h4>Conception d'une architecture sécurisée PKI, DMZ &amp; Filtrage réseau</h4>
-          <p>Dossier d'architecture technique de cybersécurité pour une infrastructure d'organisation.</p>
-          <div class="tags-row"><span class="tag">Cybersécurité</span><span class="tag">PKI / X.509</span><span class="tag">DMZ</span></div>
+          <h4>Travaux pratiques BTS SIO</h4>
+          <p>Windows Server, serveur d’IA sécurisé, PowerShell, réseau, GLPI et cybersécurité.</p>
+          <div class="tags-row"><span class="tag">Windows Server</span><span class="tag">Linux</span><span class="tag">Réseau</span><span class="tag">Cybersécurité</span></div>
           <span class="projet-more">Voir le détail</span>
         </div>
       </article>
@@ -1080,11 +1095,6 @@
       <div class="veille-axe"><h4>3. Sécurité &amp; Infrastructure</h4><p>Vulnérabilités, chiffrement, sauvegardes, segmentation : protéger ce qui reste en local.</p></div>
     </div>
 
-    <div id="veille-selection-wrap" hidden>
-      <p class="section-label">Ma sélection annotée</p>
-      <div class="veille-grid" id="veille-selection"></div>
-    </div>
-
     <div class="veille-head" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
       <p class="section-label" style="margin-bottom: 0;">Derniers articles collectés</p>
       <span id="veille-sync-badge" class="tag green">Collecte automatique quotidienne</span>
@@ -1100,12 +1110,13 @@
     <div class="veille-grid" id="veille-articles">
       <p class="section-intro">Les articles apparaissent ici après la première exécution de la collecte automatique.</p>
     </div>
+    <div class="veille-more"><button type="button" id="veille-more" class="btn-primary" hidden></button></div>
 
     <!-- Outils, méthodologie et sources de veille -->
     <div class="veille-tools">
       <h4><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-rss"/></svg>Méthodologie, outils et sources de veille</h4>
       <p style="font-size: 13px; color: var(--muted); margin-bottom: 14px;">
-        Veille documentée pour l'épreuve E5 : articles classés automatiquement par axe thématique (les articles mis en avant sont annotés),
+        Veille documentée pour l'épreuve E5 : articles classés automatiquement par axe thématique,
         collectés chaque jour par un script Python (GitHub Actions), archivés dans <code>veille_archive.json</code> et affichés sur cette page.
       </p>
       <div class="tags-row">

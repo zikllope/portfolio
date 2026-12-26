@@ -1,0 +1,20 @@
+name: Télécharger les photos dans le dépôt
+on:
+  workflow_dispatch:
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Téléchargement
+        run: python3 telecharger_photos.py
+      - name: Commit et push
+        if: always()
+        run: |
+          git config user.email "action@github.com"
+          git config user.name "GitHub Action"
+          git add index.html
+          [ -d assets/images ] && git add assets/images
+          git diff --staged --quiet || (git commit -m "Photos enregistrées dans le dépôt" && git pull --rebase && git push)

@@ -1,0 +1,20 @@
+{
+ "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=1000&q=80": "profil/presentation.jpg",
+ "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=640&q=80": "stages/premiere-annee/telephonie.jpg",
+ "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=640&q=80": "stages/premiere-annee/flotte-mobile.jpg",
+ "https://images.unsplash.com/photo-1629654297299-c8506221ca97?w=640&q=80": "stages/premiere-annee/postes-windows.jpg",
+ "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=640&q=80": "stages/premiere-annee/phishing.jpg",
+ "https://images.pexels.com/photos/10816120/pexels-photo-10816120.jpeg?auto=compress&cs=tinysrgb&w=640": "stages/deuxieme-annee/supervision.jpg",
+ "https://images.pexels.com/photos/2881229/pexels-photo-2881229.jpeg?auto=compress&cs=tinysrgb&w=640": "stages/deuxieme-annee/analyse-reseau.jpg",
+ "https://images.pexels.com/photos/38246354/pexels-photo-38246354.jpeg?auto=compress&cs=tinysrgb&w=640": "stages/deuxieme-annee/migration.jpg",
+ "https://images.pexels.com/photos/3973978/pexels-photo-3973978.jpeg?auto=compress&cs=tinysrgb&w=640": "stages/deuxieme-annee/telephones.jpg",
+ "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=640&q=80": "homelab/serveur.jpg",
+ "https://images.pexels.com/photos/5223887/pexels-photo-5223887.jpeg?auto=compress&cs=tinysrgb&w=640": "projets/veille.jpg",
+ "https://images.pexels.com/photos/8636589/pexels-photo-8636589.jpeg?auto=compress&cs=tinysrgb&w=640": "projets/windows-server.jpg",
+ "https://images.pexels.com/photos/37605911/pexels-photo-37605911.jpeg?auto=compress&cs=tinysrgb&w=640": "projets/serveur-ia.jpg",
+ "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=640&q=80": "projets/powershell.jpg",
+ "https://images.pexels.com/photos/6804586/pexels-photo-6804586.jpeg?auto=compress&cs=tinysrgb&w=640": "projets/vlan.jpg",
+ "https://images.unsplash.com/photo-1607799279861-4dd421887fb3?w=640&q=80": "projets/glpi.jpg",
+ "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=640&q=80": "projets/pki.jpg",
+ "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1400&q=80": "accueil/fond.jpg"
+}

@@ -16,13 +16,12 @@ const MODALS = {
     company: true,
     title: "Toit et Joie – Poste Habitat",
     logo: LOGO,
-    badge: "Stage de première année · 01/06/2025 au 03/07/2025",
-    context: "Stage de 5 semaines à temps plein au sein du pôle informatique, en collaboration avec l'équipe Support utilisateur (N1/N2) puis l'équipe Réseau & Systèmes. Outils rencontrés : Active Directory, RSAT, Windows 11 Pro, FreshService, MDM, ToIP 3CX, pare-feu Orange.",
+    badge: "Stage de première année · 5 semaines",
+    context: "Stage de 5 semaines à temps plein au sein du pôle informatique, en collaboration avec l'équipe Support utilisateur (N1/N2) puis l'équipe Réseau & Systèmes. Outils rencontrés : Active Directory, RSAT, Windows 11 Pro, FreshService, MDM, ToIP 3CX, pare-feu.",
     missions: [
       "Déploiement du softphone 3CX et installation réseau du nouveau service CRC",
-      "Enrôlement et sécurisation d'une flotte de 60 iPhone (MDM & VPP)",
       "Administration Windows 11, RSAT, Active Directory et dépannage BitLocker",
-      "Participation à la campagne de sensibilisation au phishing (pare-feu Orange, Microsoft 365)"
+      "Participation à la campagne de sensibilisation au phishing (filtrage, Microsoft 365)"
     ],
     skills: [E5.pat, E5.inc, E5.prj, E5.srv, E5.dev]
   },
@@ -40,19 +39,6 @@ const MODALS = {
     ],
     skills: [E5.pat, E5.inc, E5.prj, E5.srv]
   },
-  "stage-mdm": {
-    title: "Enrôlement et sécurisation d'une flotte de 60 iPhone (MDM & VPP)",
-    badge: "Stage (Entreprise)",
-    desc: "Préparation, enrôlement et déploiement de profils de sécurité sur 60 smartphones Apple d'entreprise, avec diagnostic d'un incident empêchant l'installation des applications professionnelles.",
-    tech: ["MDM", "Apple VPP", "Microsoft Authenticator", "MFA", "Flotte mobile"],
-    missions: [
-      "Attribuer les profils MDM et les licences VPP aux téléphones",
-      "Diagnostiquer l'absence d'Outlook et Edge : rupture de synchronisation de la licence VPP, puis rétablir les flux",
-      "Déployer l'authentification multifacteur via Microsoft Authenticator",
-      "Mettre à jour la base de données de suivi de la flotte"
-    ],
-    skills: [E5.pat, E5.inc, E5.srv, E5.dev]
-  },
   "stage-win": {
     title: "Administration Windows 11, RSAT, Active Directory & dépannage BitLocker",
     badge: "Stage (Entreprise)",
@@ -69,8 +55,8 @@ const MODALS = {
   "stage-phishing": {
     title: "Cybersécurité opérationnelle & campagne anti-phishing",
     badge: "Stage (Entreprise)",
-    desc: "Participation à la campagne de sensibilisation à l'ingénierie sociale menée avec le prestataire AAI2.",
-    tech: ["Pare-feu Orange", "Microsoft 365 / Exchange Online", "Filtrage de flux", "Anti-phishing"],
+    desc: "Participation à la campagne de sensibilisation à l'ingénierie sociale menée avec un prestataire.",
+    tech: ["Pare-feu", "Microsoft 365 / Exchange Online", "Filtrage de flux", "Anti-phishing"],
     missions: [
       "Paramétrer les règles de filtrage du pare-feu pour autoriser les flux de test",
       "Whitelister les domaines de simulation sur les passerelles de messagerie Microsoft 365",
@@ -79,24 +65,79 @@ const MODALS = {
     skills: [E5.pat, E5.dev]
   },
   "proj-homelab": {
-    title: "Homelab personnel d'infrastructure locale & serveur d'agents IA",
+    title: "Homelab IA local : RAG, Ollama et API FastAPI",
     badge: "Personnel / Homelab",
-    desc: "Environnement serveur dédié à domicile hébergeant des agents d'intelligence artificielle, exécutés localement sans dépendance au cloud.",
-    tech: ["Homelab", "Agents IA locaux", "Linux / Docker", "Virtualisation", "Segmentation réseau", "On-premise"],
+    desc: "Deux anciennes tours remises en état sous Linux pour héberger une IA en local, qui répond à partir de mes propres documents sans les envoyer à un service cloud.",
+    tech: ["Linux", "Docker / Docker Compose", "Ollama", "RAG", "ChromaDB", "BGE-M3", "Reranker", "FastAPI"],
     missions: [
-      "Segmenter le réseau local avec adressage statique",
-      "Sécuriser l'accès distant (SSH, reverse proxy)",
-      "Déployer des environnements virtualisés et conteneurisés sous Linux",
-      "Gérer l'allocation des ressources (CPU, mémoire, accélération d'inférence)",
-      "Mettre en place des modèles d'IA locaux pour l'assistance et l'automatisation"
+      "Remettre en état deux tours et installer Linux",
+      "Héberger des modèles d'IA avec Ollama",
+      "Mettre en place un RAG exposé par une API FastAPI",
+      "Sécuriser l'accès (pare-feu UFW, SSH)",
+      "Documenter et maintenir les services"
     ],
     sections: [
-      { title: "Architecture", diagram: "Réseau local (192.168.1.0/24)\n\n SRVIA01 (Debian 12)            Home Lab (Ubuntu, Docker)\n ├─ Ollama (natif, :11434)      ├─ Interfaces / services web\n ├─ ChromaDB + reranker         └─ Conteneurs Docker Compose\n └─ API FastAPI (Docker)\n        ▲                               │\n        └──────── requêtes HTTP ◄───────┘\n\n Pare-feu UFW : politique « drop », SSH (port 2222) et Docker → Ollama autorisés uniquement" },
-      { title: "Pipeline RAG (réponses sur mes propres documents)", ordered: true, items: ["Vectorisation des documents (BGE-M3) et stockage dans ChromaDB", "Recherche des 7 passages les plus proches", "Reclassement par BGE-Reranker-v2-m3, seuil de pertinence 0,30", "Maximum 3 passages transmis au modèle (Qwen 2.5 Coder)", "Si rien de pertinent : réponse « Information absente des documents. »"] },
-      { title: "Choix techniques", items: ["Ollama installé nativement et volontairement hors Docker (accès direct aux ressources de la machine)", "Deux machines séparées : calcul et données d'un côté, interfaces de l'autre", "Modèles : qwen2.5-coder:7b, deepseek-r1:8b, dolphin-mistral:7b, bge-m3", "Aucune donnée envoyée à un service cloud : tout reste sur le réseau local"] },
-      { title: "Lien avec ma veille", text: "Ce Homelab est à l'origine de mon sujet de veille : héberger l'IA et les données en local pour en garder la maîtrise et la sécurité." }
+      { title: "Architecture simplifiée", diagram: "Machine services (Ubuntu, Docker)\n        │ requêtes HTTP\n        ▼\nMachine IA (Debian 12)\n ├─ API FastAPI (Docker)\n ├─ ChromaDB + reranker\n └─ Ollama (natif)" },
+      { title: "Pipeline RAG", ordered: true, items: ["Vectorisation des documents (BGE-M3) et stockage dans ChromaDB", "Recherche des 7 passages les plus proches", "Reclassement par BGE-Reranker-v2-m3, seuil de pertinence 0,30", "Maximum 3 passages transmis au modèle (Qwen 2.5 Coder)", "Si rien de pertinent : réponse « Information absente des documents. »"] },
+      { title: "Lien avec ma veille", text: "Ce homelab est à l'origine de mon sujet de veille : héberger l'IA et les données en local pour en garder la maîtrise." }
     ],
-    skills: ["Administration Linux", "Conteneurisation et virtualisation", "Segmentation réseau", "Accès distant sécurisé", "IA locale"]
+    skills: ["Intégration d'un LLM dans une API", "RAG", "Administration Linux", "Conteneurisation", "Accès distant sécurisé"]
+  },
+  "s2-sup": {
+    title: "Script de supervision réseau",
+    badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
+    desc: "Développement d’un script qui teste en continu des équipements et services, alerte et journalise.",
+    tech: ["Script", "Ping", "Automatisation"],
+    missions: ["Surveiller en continu routeurs, switchs, serveurs, DNS et accès Internet", "Déclencher une notification après plusieurs échecs consécutifs", "Enregistrer les événements dans un fichier texte", "Faciliter l’analyse des interruptions réseau"],
+    skills: [E5.pat, E5.inc]
+  },
+  "s2-ana": {
+    title: "Analyse des interruptions réseau",
+    badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
+    desc: "Participation à la recherche de l’origine de coupures affectant les communications et certaines applications du service client.",
+    tech: ["Wireshark", "Diagnostic", "Tests réseau"],
+    missions: ["Participer à la recherche de l’origine des interruptions", "Réaliser des tests réseau et analyser des captures Wireshark", "Collecter des éléments pour distinguer une cause interne d’une cause chez un prestataire", "Échanger avec les intervenants techniques"],
+    skills: [E5.inc]
+  },
+  "s2-mig": {
+    title: "Participation à une migration entre data centers",
+    badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
+    desc: "Tests, vérifications et observation d’une migration, avec maintien de l’accès aux services.",
+    tech: ["DNS", "VPN", "Continuité de service"],
+    missions: ["Tester le réseau, la résolution DNS et un DNS alternatif", "Tester les connexions VPN, y compris via Wi-Fi comme solution temporaire", "Vérifier que les collaborateurs, sur site ou à distance, pouvaient continuer à travailler", "Transmettre les consignes pour maintenir l’accès aux services"],
+    skills: [E5.pat, E5.prj, E5.srv]
+  },
+  "s2-iph": {
+    title: "Préparation d’iPhone et support informatique",
+    badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
+    desc: "Préparation d’environ 60 iPhone et interventions de support sur les postes.",
+    tech: ["iPhone", "Support", "SAV HP"],
+    missions: ["Mettre à jour, enrôler et configurer environ 60 iPhone", "Contacter les collaborateurs et planifier les remises", "Récupérer et réinitialiser les anciens appareils", "Préparer d’autres iPhone pour des collaborateurs internes", "Diagnostiquer des postes et demander des interventions sous garantie au SAV HP"],
+    skills: [E5.pat, E5.inc, E5.srv]
+  },
+  "proj-veille": {
+    title: "Veille technologique automatisée en Python",
+    badge: "Portfolio",
+    desc: "Collecte, filtrage et publication quotidienne d’articles depuis des flux RSS.",
+    tech: ["Python", "RSS", "JSON", "GitHub Actions"],
+    missions: ["Lire les flux et normaliser les dates", "Filtrer et classer les articles par axe", "Archiver et publier automatiquement chaque jour"],
+    skills: [E5.web, E5.dev]
+  },
+  "proj-ws": {
+    title: "Maquette Windows Server 2025",
+    badge: "Formation BTS",
+    desc: "Domaine paris.louvre sous VirtualBox en réseau isolé.",
+    tech: ["Windows Server 2025", "AD DS", "DNS", "DHCP", "VirtualBox", "GLPI"],
+    missions: ["Installer un contrôleur de domaine avec DNS et DHCP", "Mettre en place un serveur de fichiers, des UO et des groupes de sécurité", "Documenter le plan, le journal et les décisions"],
+    skills: [E5.pat, E5.srv]
+  },
+  "proj-ia": {
+    title: "Serveur d’IA sécurisé",
+    badge: "Formation BTS",
+    desc: "Deux VM Linux sur réseau NAT avec un service Ollama.",
+    tech: ["Linux", "Ollama", "SSH", "VLAN"],
+    missions: ["Durcir le système (SSH par clé)", "Installer Ollama sur la VM back-end", "Établir un plan d’adressage par VLAN"],
+    skills: [E5.pat, E5.srv]
   },
   "proj-powershell": {
     title: "Automatisation Active Directory par script PowerShell (gestion-eleves.ps1)",
@@ -309,8 +350,8 @@ function formatVeilleDate(dateStr) {
   return d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
 }
 
-function renderVeilleArticles(articles) {
-  const container = document.getElementById("veille-articles");
+function renderVeilleArticles(articles, targetId = "veille-articles") {
+  const container = document.getElementById(targetId);
   if (!container) return;
   container.innerHTML = "";
 
@@ -349,13 +390,21 @@ function renderVeilleArticles(articles) {
     card.appendChild(header);
     card.appendChild(h4);
     card.appendChild(p);
+    if (art.note) {
+      const n = document.createElement("p");
+      n.className = "veille-note";
+      const b = document.createElement("strong");
+      b.textContent = "Mon analyse : ";
+      n.append(b, art.note);
+      card.appendChild(n);
+    }
     card.appendChild(tagsRow);
     container.appendChild(card);
   });
 }
 
 function filterVeille(category) {
-  const cards = document.querySelectorAll("#veille-articles .veille-card");
+  const cards = document.querySelectorAll("#veille .veille-card");
   cards.forEach((card) => {
     const cardCat = card.getAttribute("data-category");
     card.hidden = !(category === "all" || cardCat === category);
@@ -372,6 +421,17 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => filterVeille(btn.getAttribute("data-veille-filter")));
   });
 
+  fetch("annotations.json")
+    .then((res) => (res.ok ? res.json() : null))
+    .then((data) => {
+      if (!data || !data.articles.length) return;
+      renderVeilleArticles(data.articles, "veille-selection");
+      document.getElementById("veille-selection-wrap").hidden = false;
+      const active = document.querySelector("[data-veille-filter].is-active");
+      filterVeille(active ? active.dataset.veilleFilter : "all");
+    })
+    .catch(() => {});
+
   fetch("articles.json")
     .then((res) => {
       if (!res.ok) throw new Error("Fichier articles.json indisponible");
@@ -384,7 +444,8 @@ document.addEventListener("DOMContentLoaded", () => {
       if (badge && data.last_updated) {
         badge.textContent = `Actualisé le ${formatVeilleDate(data.last_updated)}`;
       }
-      filterVeille("all");
+      const active = document.querySelector("[data-veille-filter].is-active");
+      filterVeille(active ? active.dataset.veilleFilter : "all");
     })
     .catch((err) => {
       console.log("Mode affichage statique actif :", err.message);

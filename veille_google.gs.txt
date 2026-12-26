@@ -28,7 +28,7 @@ function getDoc_() {
 }
 
 function updateDoc() {
-  const arts = getArticles_();
+  const arts = getArticles_().filter(a => !a.hors_sujet);
   const doc = getDoc_(), body = doc.getBody();
   body.clear();
   body.appendParagraph(DOC_TITLE).setHeading(DocumentApp.ParagraphHeading.TITLE);
@@ -48,7 +48,7 @@ function updateDoc() {
 
 function sendWeeklyEmail() {
   const since = Utilities.formatDate(new Date(Date.now() - 7 * 864e5), 'UTC', 'yyyy-MM-dd');
-  const week = getArticles_().filter(a => a.date >= since);
+  const week = getArticles_().filter(a => !a.hors_sujet && a.date >= since);
   const url = getDoc_().getUrl();
   let html = '<h2>Veille de la semaine - ' + week.length + ' articles</h2><p>Archive complète : <a href="' + url + '">Google Doc</a></p>';
   ['IA locale & Self-hosting', 'Souveraineté & RGPD', 'Sécurité & Infrastructure'].forEach(cat => {

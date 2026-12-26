@@ -1,0 +1,108 @@
+{
+  "articles": [
+    {
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "date": "2026-12-24",
+      "source": "The Hacker News",
+      "category": "Sécurité & Infrastructure",
+      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company sa...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "note": "Un service d'administration exposé sur Internet devient une cible dès qu'une faille est exploitée avant d'être corrigée. J'en retiens l'intérêt de limiter l'exposition des services et de filtrer les accès au pare-feu."
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "date": "2026-12-24",
+      "source": "BleepingComputer",
+      "category": "Sécurité & Infrastructure",
+      "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "note": "La fuite passe par un prestataire d'analyse de données dans le cloud : confier ses données à un tiers ne transfère pas tout le risque. Cet exemple rejoint directement ma question de veille sur la maîtrise des données."
+    },
+    {
+      "title": "IA locale sur PC et Mac, pourquoi la mémoire compte autant que votre GPU Nvidia",
+      "link": "https://www.zdnet.fr/pratique/ia-locale-sur-pc-et-mac-pourquoi-la-memoire-compte-autant-que-votre-gpu-nvidia-510770.htm#xtor=123456",
+      "date": "2026-12-23",
+      "source": "ZDNet",
+      "category": "IA locale & Self-hosting",
+      "summary": "Faire tourner des modèles d'IA hors ligne avec Ollama ou LM Studio réduit vos coûts de tokens et protège vos données. Du simple PC professionnel Copilot+ aux Mac Studio M5 Ultra et GPU Nvidia GeForce RTX 5090, le vrai critère reste le couple capacité et bande passante mémoire.",
+      "tags": [
+        "Veille RSS",
+        "IA locale & Self-hosting"
+      ],
+      "note": "Je retiens que la mémoire disponible est un critère aussi important que le GPU pour faire tourner un modèle en local. C'est un point clé pour dimensionner un homelab comme le mien et choisir la taille des modèles."
+    },
+    {
+      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "date": "2026-12-23",
+      "source": "The Hacker News",
+      "category": "Sécurité & Infrastructure",
+      "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to c...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "note": "Le volume de failles publiées en une journée montre qu'héberger ses services chez soi impose de suivre les correctifs. Mes machines d'IA tournent sous Linux : la mise à jour du noyau fait partie de leur maintenance."
+    },
+    {
+      "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
+      "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
+      "date": "2026-12-21",
+      "source": "CNIL",
+      "category": "Souveraineté & RGPD",
+      "summary": "Le Comité européen de la protection des données (CEPD) vient d’approuver une certification destinée aux sous-traitants établis en Europe. Cette certification, initiée par la CNIL, a vocation à devenir une marque de confiance européenne, gage de conformité au RGPD.",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "note": "Une certification européenne pour les sous-traitants donnerait un repère concret pour choisir un prestataire qui traite des données personnelles. Elle concerne aussi les services d'IA utilisés en sous-traitance."
+    },
+    {
+      "title": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.",
+      "link": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "date": "2026-11-20",
+      "source": "Ars Technica",
+      "category": "Souveraineté & RGPD",
+      "summary": "Test using prompts with unique, trackable secrets proves that data doesn't stay private.",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "note": "Des informations insérées dans des requêtes permettent de tester ce que deviennent les données confiées à des outils d'IA. C'est un argument pour traiter les documents sensibles avec un modèle hébergé en local."
+    },
+    {
+      "title": "Signal slams door on prying AI agents to protect privacy",
+      "link": "https://www.theregister.com/security/2026/11/20/signal-slams-door-on-prying-ai-agents-to-protect-privacy/5311466",
+      "date": "2026-11-20",
+      "source": "The Register",
+      "category": "Souveraineté & RGPD",
+      "summary": "Apple, Google, and Microsoft called out for failing to provide developers with adequate AI agent controls",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "note": "Les agents IA posent un problème nouveau : ils peuvent accéder à des contenus que l'utilisateur pensait protégés. Avant de donner des outils à un agent, il faut définir précisément ce qu'il a le droit de lire."
+    },
+    {
+      "title": "NetBird : un VPN mesh open source et auto-hébergé pour accéder à son réseau à distance",
+      "link": "https://www.it-connect.fr/tuto-netbird-vpn-maille-auto-heberge/",
+      "date": "2026-11-02",
+      "source": "IT-Connect",
+      "category": "IA locale & Self-hosting",
+      "summary": "Tutoriel NetBird : installez un VPN maillé WireGuard auto-hébergé avec Docker, déployez un routing peer LXC sur Proxmox et publiez vos services. Le post NetBird : un VPN mesh open source et auto-hébergé pour accéder à son réseau à distance a été publié sur IT-Connect.",
+      "tags": [
+        "Veille RSS",
+        "IA locale & Self-hosting"
+      ],
+      "note": "Un VPN maillé auto-hébergé permet d'accéder à distance à son réseau en gardant la maîtrise du point de contrôle. C'est une piste à étudier pour un homelab, à comparer avec l'accès SSH classique."
+    }
+  ]
+}

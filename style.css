@@ -1508,3 +1508,9 @@ nav {
 .modal-text{margin:0;line-height:1.6}
 .veille-axes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:24px 0}
 .veille-axe h4{margin:0 0 6px}.veille-axe p{margin:0;font-size:14px;color:var(--muted)}
+
+/* Stages par année, mots-clés d'accueil, annotations de veille */
+.stage-year { font-size: 1.4rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--navy); margin: 40px 0 16px; }
+.hero-tags { margin: -12px 0 22px; }
+.veille-note { border-left: 3px solid var(--accent); padding-left: 10px; color: var(--text); }
+#veille-selection { margin-bottom: 32px; }

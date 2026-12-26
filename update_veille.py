@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Veille automatisée - BTS SIO SISR.
 Sujet : Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse.
-1. Lit feeds.txt  2. Filtre (données/sécurité ET IA/local/cloud)  3. Normalise les dates
+1. Lit feeds.txt  2. Filtre (axe de veille identifié ET contexte IA/local/cloud)  3. Normalise les dates
 4. Écrit veille_archive.json (historique complet, jamais purgé) et articles.json (12 derniers, pour le site)."""
 import json, os, re, sys, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
@@ -11,23 +11,37 @@ SUBJECT = "Sécurité et souveraineté des données à l'ère de l'IA : le local
 SITE_MAX, PER_FEED_MAX = 12, 5
 TRUSTED = ("cert.ssi.gouv.fr", "cnil.fr", "privacyguides.org")  # pertinents sans mot-clé de contexte
 
-DATA_KW = [r"donn[ée]es", r"\bdata\b", r"privacy", r"vie priv[ée]e", r"rgpd", r"gdpr", r"cnil", r"souverain", r"sovereign",
-           r"chiffrement", r"encrypt", r"sauvegarde", r"backup", r"fuite", r"breach", r"leak", r"cloud act", r"ransomware",
-           r"vuln[ée]rabilit", r"cve-\d", r"zero.?day", r"pare-feu", r"firewall", r"vpn", r"surveillance"]
 CTX_KW = [r"\bia\b", r"\bai\b", r"\bllm", r"intelligence artificielle", r"chatgpt", r"openai", r"copilot", r"\blocal", r"on-?prem",
           r"self-?host", r"homelab", r"home lab", r"open.?source", r"ollama", r"llama", r"\bcloud\b", r"docker", r"linux", r"proxmox"]
-CATEGORIES = {
-    "IA locale & Self-hosting": [r"ollama", r"llama", r"\bllm", r"self-?host", r"homelab", r"on-?prem", r"\blocal", r"open.?source", r"docker", r"proxmox"],
-    "Souveraineté & RGPD": [r"rgpd", r"gdpr", r"cnil", r"souverain", r"sovereign", r"privacy", r"vie priv[ée]e", r"cloud act", r"openai", r"chatgpt", r"donn[ée]es"],
-    "Sécurité & Infrastructure": [r"vuln[ée]rabilit", r"cve-\d", r"ransomware", r"chiffrement", r"encrypt", r"pare-feu", r"firewall", r"vpn", r"backup", r"sauvegarde", r"breach", r"fuite"],
-}
+SEC = [r"vuln[ée]rabilit", r"vulnerabilit", r"\bfaille", r"\bflaws?\b", r"cve-\d", r"exploit", r"ransomware", r"rançongiciel", r"malware", r"breach", r"hack", r"attack", r"backdoor", r"phishing", r"chiffrement", r"encrypt", r"pare-feu", r"firewall", r"sauvegarde", r"\bbackup", r"zero.?day", r"fuite de données", r"data leak"]
+LOCAL = [r"ollama", r"llama\.cpp", r"\bvllm\b", r"\bia locale\b", r"\blocal (llms?|ai|models?)\b", r"\bllms? locaux", r"mod[èe]les? locaux", r"self-?host", r"homelab", r"auto-?h[ée]berg", r"open.?weights?", r"\b(llms?|ai|ia)\b.{0,40}(en local|on-?prem|locally)"]
+SOVEREIGN = [r"\brgpd\b", r"\bgdpr\b", r"souverain", r"sovereign", r"cloud act", r"données (personnelles|à caractère personnel)", r"personal data", r"vie priv[ée]e", r"\bprivacy\b", r"data protection", r"protection des données"]
+EXCLUDE = [r"rapport social unique", r"études scientifiques", r"salon des maires", r"astuces", r"bons? plans?", r"\bpromo", r"black friday", r"recrute", r"offre d.emploi"]
+CAT_LOCAL, CAT_SOV, CAT_SEC = "IA locale & Self-hosting", "Souveraineté & RGPD", "Sécurité & Infrastructure"
+SOURCES = {"feeds.feedburner.com": "The Hacker News", "thehackernews.com": "The Hacker News", "cert.ssi.gouv.fr": "CERT-FR", "cert.cyber.gouv.fr": "CERT-FR", "cnil.fr": "CNIL", "it-connect.fr": "IT-Connect", "numerama.com": "Numerama", "zdnet.fr": "ZDNet", "bleepingcomputer.com": "BleepingComputer", "theregister.com": "The Register", "privacyguides.org": "Privacy Guides", "arstechnica.com": "Ars Technica", "feeds.arstechnica.com": "Ars Technica", "huggingface.co": "Hugging Face", "selfh.st": "selfh.st"}
 
 def has(pats, text): return any(re.search(p, text) for p in pats)
 def clean(t): return " ".join(re.sub(r"<.*?>", "", t or "").replace("&amp;", "&").replace("&quot;", '"').replace("&#39;", "'").replace("&nbsp;", " ").split())
-def category(text):
-    for cat, pats in CATEGORIES.items():
-        if has(pats, text): return cat
-    return "Sécurité & Infrastructure"
+def source_name(s): return SOURCES.get(s, s)
+def category(title, summary=""):
+    """Retourne l'axe de veille, ou None si l'article est hors sujet. Le titre prime sur le résumé ;
+    une faille reste classée en sécurité même si elle concerne Linux ou un outil auto-hébergé."""
+    t, s = title.lower(), summary.lower()
+    if has(EXCLUDE, t): return None
+    for text in (t, s):
+        if has(SEC, text): return CAT_SEC
+        if has(LOCAL, text): return CAT_LOCAL
+        if has(SOVEREIGN, text): return CAT_SOV
+    return None
+
+def reclassify(a):
+    a["source"] = source_name(a["source"])
+    cat = category(a["title"], a.get("summary", ""))
+    a["hors_sujet"] = cat is None
+    if cat:
+        a["category"] = cat
+        a["tags"] = ["Veille RSS", cat]
+
 def iso_date(s):
     try: return parsedate_to_datetime(s).astimezone(timezone.utc).strftime("%Y-%m-%d")
     except Exception: pass
@@ -51,12 +65,13 @@ def fetch_feed(url):
     out = []
     for title, link, desc, date in rows:
         text = f"{title} {clean(desc)}".lower()
-        if not has(DATA_KW, text): continue
-        if not (host in TRUSTED or has(CTX_KW, text)): continue
         summary = clean(desc)
-        out.append({"title": clean(title), "link": link.strip(), "date": iso_date(date), "source": host,
-                    "category": category(text), "summary": summary[:277] + "..." if len(summary) > 280 else summary,
-                    "tags": ["Veille RSS", category(text)]})
+        cat = category(clean(title), summary)
+        if cat is None: continue
+        if not (host in TRUSTED or has(CTX_KW, text)): continue
+        out.append({"title": clean(title), "link": link.strip(), "date": iso_date(date), "source": source_name(host),
+                    "category": cat, "summary": summary[:277] + "..." if len(summary) > 280 else summary,
+                    "tags": ["Veille RSS", cat]})
     return sorted(out, key=lambda a: a["date"], reverse=True)[:PER_FEED_MAX]
 
 def load(path, default):
@@ -80,10 +95,11 @@ def main():
             except Exception as e:
                 print(f"[WARN] flux indisponible : {url} ({e})", file=sys.stderr)
     archive.sort(key=lambda a: (a["date"], a.get("added", "")), reverse=True)
+    for a in archive: reclassify(a)  # applique les règles actuelles à tout l'historique
     now = datetime.now(timezone.utc)
     json.dump({"subject": SUBJECT, "last_updated": now.strftime("%Y-%m-%d"), "total_articles": len(archive), "articles": archive},
               open("veille_archive.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    site = archive[:SITE_MAX]
+    site = [a for a in archive if not a["hors_sujet"]][:SITE_MAX]
     json.dump({"subject": SUBJECT, "last_updated": now.strftime("%Y-%m-%d"), "total_articles": len(site), "articles": site},
               open("articles.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
     print(f"[OK] {new} nouveaux articles, {len(archive)} archivés, {len(site)} affichés sur le site")

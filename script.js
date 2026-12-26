@@ -16,7 +16,7 @@ const MODALS = {
     company: true,
     title: "Toit et Joie – Poste Habitat",
     logo: LOGO,
-    badge: "Stage de première année · 5 semaines",
+    badge: "Stage de première année · 01/06/2026 au 03/07/2026",
     context: "Stage de 5 semaines à temps plein au sein du pôle informatique, en collaboration avec l'équipe Support utilisateur (N1/N2) puis l'équipe Réseau & Systèmes. Outils rencontrés : Active Directory, RSAT, Windows 11 Pro, FreshService, MDM, ToIP 3CX, pare-feu.",
     missions: [
       "Déploiement du softphone 3CX et installation réseau du nouveau service CRC",
@@ -38,6 +38,19 @@ const MODALS = {
       "Installer les postes du CRC : câblage, branchements, vérification de la connectivité, déploiement des logiciels"
     ],
     skills: [E5.pat, E5.inc, E5.prj, E5.srv]
+  },
+  "stage-mdm": {
+    title: "Lancement de l'enrôlement d'une flotte de 60 iPhone (MDM & VPP)",
+    badge: "Stage (Entreprise)",
+    desc: "Début d'une campagne terminée en deuxième année : préparation, enrôlement et profils de sécurité pour 60 smartphones Apple d'entreprise, avec diagnostic d'un incident empêchant l'installation des applications professionnelles.",
+    tech: ["MDM", "Apple VPP", "Microsoft Authenticator", "MFA", "Flotte mobile"],
+    missions: [
+      "Attribuer les profils MDM et les licences VPP aux téléphones",
+      "Diagnostiquer l'absence d'Outlook et Edge : rupture de synchronisation de la licence VPP, puis rétablir les flux",
+      "Déployer l'authentification multifacteur via Microsoft Authenticator",
+      "Mettre à jour la base de données de suivi de la flotte"
+    ],
+    skills: [E5.pat, E5.inc, E5.srv, E5.dev]
   },
   "stage-win": {
     title: "Administration Windows 11, RSAT, Active Directory & dépannage BitLocker",
@@ -73,6 +86,7 @@ const MODALS = {
       "Remettre en état deux tours et installer Linux",
       "Héberger des modèles d'IA avec Ollama",
       "Mettre en place un RAG exposé par une API FastAPI",
+      "Mettre en place des agents IA exécutés en local",
       "Sécuriser l'accès (pare-feu UFW, SSH)",
       "Documenter et maintenir les services"
     ],
@@ -87,8 +101,8 @@ const MODALS = {
     title: "Script de supervision réseau",
     badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
     desc: "Développement d’un script qui teste en continu des équipements et services, alerte et journalise.",
-    tech: ["Script", "Ping", "Automatisation"],
-    missions: ["Surveiller en continu routeurs, switchs, serveurs, DNS et accès Internet", "Déclencher une notification après plusieurs échecs consécutifs", "Enregistrer les événements dans un fichier texte", "Faciliter l’analyse des interruptions réseau"],
+    tech: ["PowerShell", "Python", "Ping", "Automatisation"],
+    missions: ["Écrire avec l’aide de l’IA, et comprendre, des scripts en PowerShell et en Python", "Surveiller en continu routeur, switchs, serveurs, DNS et accès Internet", "Afficher une notification après 4 délais dépassés consécutifs", "Enregistrer les événements dans un fichier texte", "Faciliter l’analyse des interruptions réseau"],
     skills: [E5.pat, E5.inc]
   },
   "s2-ana": {
@@ -96,7 +110,7 @@ const MODALS = {
     badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
     desc: "Participation à la recherche de l’origine de coupures affectant les communications et certaines applications du service client.",
     tech: ["Wireshark", "Diagnostic", "Tests réseau"],
-    missions: ["Participer à la recherche de l’origine des interruptions", "Réaliser des tests réseau et analyser des captures Wireshark", "Collecter des éléments pour distinguer une cause interne d’une cause chez un prestataire", "Échanger avec les intervenants techniques"],
+    missions: ["Participer à la recherche de l’origine des interruptions", "Réaliser des tests réseau et analyser des captures Wireshark", "Collecter des éléments pour distinguer une cause interne d’une cause chez un prestataire", "Fournir aux intervenants des éléments techniques ; la solution n’était pas trouvée à la fin du stage"],
     skills: [E5.inc]
   },
   "s2-mig": {
@@ -104,7 +118,7 @@ const MODALS = {
     badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
     desc: "Tests, vérifications et observation d’une migration, avec maintien de l’accès aux services.",
     tech: ["DNS", "VPN", "Continuité de service"],
-    missions: ["Tester le réseau, la résolution DNS et un DNS alternatif", "Tester les connexions VPN, y compris via Wi-Fi comme solution temporaire", "Vérifier que les collaborateurs, sur site ou à distance, pouvaient continuer à travailler", "Transmettre les consignes pour maintenir l’accès aux services"],
+    missions: ["Préparer et tester sur un poste la bascule vers un autre DNS, puis les consignes aux utilisateurs", "Tester le réseau et la résolution DNS", "Tester les connexions VPN, y compris via Wi-Fi comme solution temporaire", "Vérifier que les collaborateurs, sur site ou à distance, pouvaient continuer à travailler", "Transmettre les consignes pour maintenir l’accès aux services"],
     skills: [E5.pat, E5.prj, E5.srv]
   },
   "s2-iph": {
@@ -112,7 +126,7 @@ const MODALS = {
     badge: "Stage 2e année · 16/11/2026 au 18/12/2026",
     desc: "Préparation d’environ 60 iPhone et interventions de support sur les postes.",
     tech: ["iPhone", "Support", "SAV HP"],
-    missions: ["Mettre à jour, enrôler et configurer environ 60 iPhone", "Contacter les collaborateurs et planifier les remises", "Récupérer et réinitialiser les anciens appareils", "Préparer d’autres iPhone pour des collaborateurs internes", "Diagnostiquer des postes et demander des interventions sous garantie au SAV HP"],
+    missions: ["Terminer la campagne des 60 iPhone : mises à jour iOS, configuration, remise", "Contacter les collaborateurs et planifier les remises", "Récupérer et réinitialiser les anciens appareils", "Préparer des iPhone 16e pour des collaborateurs internes", "Remplacer un téléphone défaillant et réinitialiser l’ancien", "Diagnostiquer des postes et demander des interventions sous garantie au SAV HP"],
     skills: [E5.pat, E5.inc, E5.srv]
   },
   "proj-veille": {

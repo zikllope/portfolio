@@ -1,8 +1,106 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2026-12-26",
- "total_articles": 539,
+ "last_updated": "2026-12-27",
+ "total_articles": 560,
  "articles": [
+  {
+   "title": "Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ?",
+   "link": "https://www.it-connect.fr/anacron-porte-derobee-linux-cve-2026-159651/",
+   "date": "2026-12-26",
+   "source": "IT-Connect",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Google a découvert une porte dérobée dans Anacron (CVE-2026-159651). Debian testing, Ubuntu 26.10 et Kali Linux sont touchés : êtes-vous concerné ? Le post Linux : une porte dérobée est restée cachée un an dans Anacron, êtes-vous concerné ? a été publié sur IT-Connect.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+   "date": "2026-12-26",
+   "source": "BleepingComputer",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+   "date": "2026-12-26",
+   "source": "BleepingComputer",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Self-Host Weekly (26 December 2026)",
+   "link": "https://selfh.st/weekly/2026-12-26/",
+   "date": "2026-12-26",
+   "source": "selfh.st",
+   "category": "IA locale & Self-hosting",
+   "summary": "It's a Wonderful LAN",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "date": "2026-12-25",
+   "source": "BleepingComputer",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 1...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+   "date": "2026-12-25",
+   "source": "The Hacker News",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Goog...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
   {
    "title": "6 astuces pour bien maîtriser votre nouveau smartphone",
    "link": "https://www.numerama.com/tech/797707-6-astuces-pour-bien-maitriser-votre-nouveau-smartphone.html",
@@ -30,6 +128,20 @@
    ],
    "added": "2026-12-25",
    "hors_sujet": true
+  },
+  {
+   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+   "date": "2026-12-24",
+   "source": "The Hacker News",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named r...",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
   },
   {
    "title": "Vulnérabilité dans Apache Tomcat (24 décembre 2026)",
@@ -113,6 +225,20 @@
     "Sécurité & Infrastructure"
    ],
    "added": "2026-12-25",
+   "hors_sujet": false
+  },
+  {
+   "title": "Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans",
+   "link": "https://www.it-connect.fr/noyau-linux-548-cve-faille-tun-cve-2026-146388/",
+   "date": "2026-12-23",
+   "source": "IT-Connect",
+   "category": "Sécurité & Infrastructure",
+   "summary": "548 CVE pour le noyau Linux en une seule journée, dont une faille vieille de 14 ans dans TUN et un bug iSCSI. Voici les versions à installer. Le post Noyau Linux : 548 CVE publiées en une journée, dont une faille vieille de 14 ans a été publié sur IT-Connect.",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
    "hors_sujet": false
   },
   {
@@ -253,6 +379,48 @@
     "Sécurité & Infrastructure"
    ],
    "added": "2026-12-23",
+   "hors_sujet": false
+  },
+  {
+   "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+   "link": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "date": "2026-12-22",
+   "source": "The Register",
+   "category": "Sécurité & Infrastructure",
+   "summary": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
+   "tags": [
+    "Veille RSS",
+    "Sécurité & Infrastructure"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Open source is a big advantage for vuln detection, PostgreSQL core team member says",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930",
+   "date": "2026-12-22",
+   "source": "The Register",
+   "category": "IA locale & Self-hosting",
+   "summary": "The 'more eyes on the code' idea is amplified with LLMs",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "The missing middle of AI infrastructure",
+   "link": "https://www.theregister.com/ai-and-ml/2026/12/22/partner-content-the-missing-middle-of-ai-infrastructure/5317749",
+   "date": "2026-12-22",
+   "source": "The Register",
+   "category": "IA locale & Self-hosting",
+   "summary": "PARTNER CONTENT: Enterprises have reasons to bring inference in-house. Finding somewhere to run it - and someone to look after it - is another matter.",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
    "hors_sujet": false
   },
   {
@@ -438,6 +606,34 @@
    "hors_sujet": false
   },
   {
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "date": "2026-12-21",
+   "source": "Hugging Face",
+   "category": "IA locale & Self-hosting",
+   "summary": "",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+   "date": "2026-12-21",
+   "source": "Hugging Face",
+   "category": "IA locale & Self-hosting",
+   "summary": "",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
    "title": "Certification « Sous-traitant RGPD » : le futur label européen de confiance",
    "link": "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd",
    "date": "2026-12-21",
@@ -505,6 +701,34 @@
     "Sécurité & Infrastructure"
    ],
    "added": "2026-12-19",
+   "hors_sujet": false
+  },
+  {
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "date": "2026-12-18",
+   "source": "Hugging Face",
+   "category": "IA locale & Self-hosting",
+   "summary": "",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Self-Host Weekly (18 December 2026)",
+   "link": "https://selfh.st/weekly/2026-12-18/",
+   "date": "2026-12-18",
+   "source": "selfh.st",
+   "category": "IA locale & Self-hosting",
+   "summary": "Participation trophies for everyone",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
    "hors_sujet": false
   },
   {
@@ -687,6 +911,34 @@
     "Sécurité & Infrastructure"
    ],
    "added": "2026-12-18",
+   "hors_sujet": false
+  },
+  {
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "date": "2026-12-17",
+   "source": "Hugging Face",
+   "category": "IA locale & Self-hosting",
+   "summary": "",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+   "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+   "date": "2026-12-17",
+   "source": "Hugging Face",
+   "category": "IA locale & Self-hosting",
+   "summary": "",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
    "hors_sujet": false
   },
   {
@@ -1066,6 +1318,20 @@
    ],
    "added": "2026-12-14",
    "hors_sujet": true
+  },
+  {
+   "title": "Self-Host Weekly (11 December 2026)",
+   "link": "https://selfh.st/weekly/2026-12-11/",
+   "date": "2026-12-11",
+   "source": "selfh.st",
+   "category": "IA locale & Self-hosting",
+   "summary": "Hot takes, no refunds",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
   },
   {
    "title": "Multiples vulnérabilités dans le noyau Linux de Debian (11 décembre 2026)",
@@ -1919,6 +2185,34 @@
     "Sécurité & Infrastructure"
    ],
    "added": "2026-12-05",
+   "hors_sujet": false
+  },
+  {
+   "title": "Self-Host Weekly (4 December 2026)",
+   "link": "https://selfh.st/weekly/2026-12-04/",
+   "date": "2026-12-04",
+   "source": "selfh.st",
+   "category": "IA locale & Self-hosting",
+   "summary": "You had me at \"opt-out\"",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
+   "hors_sujet": false
+  },
+  {
+   "title": "Self-Hosting Wrapped: Year-in-Review Tools",
+   "link": "https://selfh.st/post/wrapped-year-in-review/",
+   "date": "2026-12-04",
+   "source": "selfh.st",
+   "category": "IA locale & Self-hosting",
+   "summary": "Year-in-review tools for your self-hosted services and stack",
+   "tags": [
+    "Veille RSS",
+    "IA locale & Self-hosting"
+   ],
+   "added": "2026-12-27",
    "hors_sujet": false
   },
   {

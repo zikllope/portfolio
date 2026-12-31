@@ -1,8 +1,162 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "total_articles": 12,
   "articles": [
+    {
+      "title": "ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance",
+      "link": "https://www.it-connect.fr/confusedtcp-cve-2026-157840-faille-noyau-linux/",
+      "date": "2026-12-31",
+      "source": "IT-Connect",
+      "category": "Sécurité & Infrastructure",
+      "summary": "ConfusedTCP (CVE-2026-157840) permet de faire planter un serveur Linux à distance, sans authentification. Correctifs, contournement : voici l'essentiel. Le post ConfusedTCP : 48 minutes suffisent pour faire planter un serveur Linux à distance a été publié sur IT-Connect.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519",
+      "link": "https://www.it-connect.fr/nsa-algorithmes-fragilises-p-256-ed25519/",
+      "date": "2026-12-31",
+      "source": "IT-Connect",
+      "category": "Sécurité & Infrastructure",
+      "summary": "La NSA publie la liste des algorithmes fragilisés par l'IA, dont P-256 et Ed25519. Le NIST fixe leur fin à 2027 : voici ce qu'il faut savoir. Le post Chiffrement : la NSA nomme les algorithmes fragilisés par l’IA, dont P-256 et Ed25519 a été publié sur IT-Connect.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "« Abandonner ces courbes dès maintenant » : pris de vitesse par l’IA et le quantique, Washington enterre avec huit ans d’avance des clés de chiffrement utilisées partout",
+      "link": "https://www.numerama.com/cyberguerre/2410843-abandonner-ces-courbes-des-maintenant-pris-de-vitesse-par-lia-et-le-quantique-washington-enterre-avec-huit-ans-davance-des-cles-de-chiffrement-utilisees-partout.html",
+      "date": "2026-12-31",
+      "source": "Numerama",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Le NIST a publié le 30 décembre 2026 un nouveau calendrier de transition cryptographique. Les courbes elliptiques les plus répandues seront interdites dans les systèmes fédéraux après 2027, et non plus 2035.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "date": "2026-12-31",
+      "source": "BleepingComputer",
+      "category": "Sécurité & Infrastructure",
+      "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "date": "2026-12-31",
+      "source": "The Hacker News",
+      "category": "Sécurité & Infrastructure",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to...",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "Multiples vulnérabilités dans Meteor (30 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1758/",
+      "date": "2026-12-30",
+      "source": "CERT-FR",
+      "category": "Sécurité & Infrastructure",
+      "summary": "De multiples vulnérabilités ont été découvertes dans Meteor. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et un contournement de la politique de sécurité.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "Vulnérabilité dans Apache Perl (30 décembre 2026)",
+      "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1759/",
+      "date": "2026-12-30",
+      "source": "CERT-FR",
+      "category": "Sécurité & Infrastructure",
+      "summary": "Une vulnérabilité a été découverte dans Apache Perl. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "category": "Sécurité & Infrastructure",
+      "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "category": "Sécurité & Infrastructure",
+      "summary": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "link": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "date": "2026-12-30",
+      "source": "BleepingComputer",
+      "category": "Sécurité & Infrastructure",
+      "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+      "tags": [
+        "Veille RSS",
+        "Sécurité & Infrastructure"
+      ],
+      "added": "2026-12-31",
+      "hors_sujet": false
+    },
     {
       "title": "Multiples vulnérabilités dans les produits Systancia (30 décembre 2026)",
       "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1757/",
@@ -10,160 +164,6 @@
       "source": "CERT-FR",
       "category": "Sécurité & Infrastructure",
       "summary": "De multiples vulnérabilités ont été découvertes dans les produits Systancia. Elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance et une élévation de privilèges.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688)",
-      "link": "https://www.it-connect.fr/qemu-cve-2026-137688-proxmox-evasion-vm/",
-      "date": "2026-12-30",
-      "source": "IT-Connect",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Une faille dans QEMU (CVE-2026-137688) permet de sortir d'une VM pour viser l'hôte. Proxmox VE, serveurs KVM, VPS : voici ce qu'il faut savoir. Le post QEMU : cette faille permet de s’échapper d’une VM et menace Proxmox VE, KVM et les VPS (CVE-2026-137688) a été publié sur IT-...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "« su » ou « sudo » sans mot de passe : des agents IA dénichent une faille enfouie depuis 26 ans dans la glibc, la bibliothèque au cœur de Linux",
-      "link": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html",
-      "date": "2026-12-30",
-      "source": "Numerama",
-      "category": "Sécurité & Infrastructure",
-      "summary": "La start-up Wakefield a publié le 29 décembre 2026 les détails d'une faille qui permet à un simple utilisateur de prendre le contrôle total de nombreux systèmes Linux, sans mot de passe administrateur. Un correctif est disponible depuis le 8 décembre.",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "link": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "date": "2026-12-30",
-      "source": "BleepingComputer",
-      "category": "Sécurité & Infrastructure",
-      "summary": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "date": "2026-12-30",
-      "source": "The Hacker News",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords, cryptocurr...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA",
-      "link": "https://www.it-connect.fr/papercut-ng-mf-failles-cve-2026-160619-160620/",
-      "date": "2026-12-29",
-      "source": "IT-Connect",
-      "category": "Sécurité & Infrastructure",
-      "summary": "PaperCut NG et MF : les versions 26.0.8 et 25.0.15 corrigent sept failles, dont deux critiques, face à des attaques en cours. Voici ce qu'il faut savoir. Le post PaperCut NG/MF : sept failles corrigées en urgence face à des attaques automatisées par IA a été publié sur IT-Conn...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu",
-      "link": "https://www.it-connect.fr/bunkerbuster-cve-2026-157642-faille-noyau-linux/",
-      "date": "2026-12-29",
-      "source": "IT-Connect",
-      "category": "Sécurité & Infrastructure",
-      "summary": "BunkerBuster (CVE-2026-157642), une faille du noyau Linux, donne accès à des services bloqués par le pare-feu en IPv6. La solution : le patch du noyau. Le post BunkerBuster : une faille du noyau Linux rend accessibles des services bloqués par le pare-feu a été publié sur IT-Co...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël",
-      "link": "https://www.it-connect.fr/google-vol-code-gemini-4/",
-      "date": "2026-12-29",
-      "source": "IT-Connect",
-      "category": "IA locale & Self-hosting",
-      "summary": "Un pirate a volé du code de Gemini 4 Hydrogen et Gemini 4 Carbon dans un environnement de test de Google, à Noël 2026. Voici ce que l'on sait. Le post Google : du code des modèles d’IA Gemini 4 volé lors d’une intrusion à Noël a été publié sur IT-Connect.",
-      "tags": [
-        "Veille RSS",
-        "IA locale & Self-hosting"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "date": "2026-12-29",
-      "source": "BleepingComputer",
-      "category": "Sécurité & Infrastructure",
-      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-      "link": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-      "date": "2026-12-29",
-      "source": "BleepingComputer",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "date": "2026-12-29",
-      "source": "The Hacker News",
-      "category": "Sécurité & Infrastructure",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalon...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-30",
-      "hors_sujet": false
-    },
-    {
-      "title": "Google cries thief as attacker steals code from two AI models",
-      "link": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
-      "date": "2026-12-29",
-      "source": "The Register",
-      "category": "Sécurité & Infrastructure",
-      "summary": "The FBI is reportedly on the case",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"

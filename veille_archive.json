@@ -1,7 +1,7 @@
 {
  "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
- "last_updated": "2027-01-01",
- "total_articles": 610,
+ "last_updated": "2027-01-02",
+ "total_articles": 611,
  "articles": [
   {
    "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -57,6 +57,20 @@
     "IA locale & Self-hosting"
    ],
    "added": "2027-01-01",
+   "hors_sujet": false
+  },
+  {
+   "title": "ManxOS steps onto the stage to honor the Isle of Man",
+   "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+   "date": "2026-12-31",
+   "source": "The Register",
+   "category": "Souveraineté & RGPD",
+   "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
+   "tags": [
+    "Veille RSS",
+    "Souveraineté & RGPD"
+   ],
+   "added": "2027-01-02",
    "hors_sujet": false
   },
   {

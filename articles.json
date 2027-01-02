@@ -1,6 +1,6 @@
 {
   "subject": "Sécurité et souveraineté des données à l'ère de l'IA : le local-first comme réponse",
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "total_articles": 12,
   "articles": [
     {
@@ -57,6 +57,20 @@
         "IA locale & Self-hosting"
       ],
       "added": "2027-01-01",
+      "hors_sujet": false
+    },
+    {
+      "title": "ManxOS steps onto the stage to honor the Isle of Man",
+      "link": "https://www.theregister.com/os-platforms/2026/12/31/manxos-steps-onto-the-stage-to-honor-the-isle-of-man/5318738",
+      "date": "2026-12-31",
+      "source": "The Register",
+      "category": "Souveraineté & RGPD",
+      "summary": "Whole new digital sovereignty-focused remix of Kubuntu with added AI",
+      "tags": [
+        "Veille RSS",
+        "Souveraineté & RGPD"
+      ],
+      "added": "2027-01-02",
       "hors_sujet": false
     },
     {
@@ -150,20 +164,6 @@
       "source": "The Hacker News",
       "category": "Sécurité & Infrastructure",
       "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person familiar...",
-      "tags": [
-        "Veille RSS",
-        "Sécurité & Infrastructure"
-      ],
-      "added": "2026-12-31",
-      "hors_sujet": false
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "date": "2026-12-31",
-      "source": "The Hacker News",
-      "category": "Sécurité & Infrastructure",
-      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a Russian-speaking operator to...",
       "tags": [
         "Veille RSS",
         "Sécurité & Infrastructure"
